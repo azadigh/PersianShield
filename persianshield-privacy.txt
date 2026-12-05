@@ -4,10 +4,10 @@
 ! NO adult content..
 ! Homepage: https://github.com/azadigh/PersianShield
 ! Coded by: github.com/azadigh and t.me/azadi_tg
-! Version: 2026.12.04
-! Last modified: 2026-12-04 00:00:59 UTC
+! Version: 2026.12.05
+! Last modified: 2026-12-05 06:23:41 UTC
 ! Expires: 1 days (update frequency)
-! Total rules: 532,391
+! Total rules: 532,414
 ! File size: 16.8 MB
 ! License: MIT
 !
@@ -743,6 +743,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /?dm=*&blogid=$script
 /?essb_counter_
 /?h=https%3A%2F%2F*&r=&sid=*&qs=*&cid=$image,1p
+/?id=GTM-
 /?imp_id=
 /?l=gtmDataLayer
 /?livehit=
@@ -1923,6 +1924,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /dfxaf3-*.js|$script
 /dg_measurement_protocol.js
 /dh-analytics-prod/*
+/didomi-unblocker.min.js
 /diffuser.js
 /digibox.gif?c=$image
 /digital-data-enrichment.min.js
@@ -2123,6 +2125,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /ezoicanalytics.js
 /ezytrack.js
 /f.gif?
+/facebook-capi/event
 /facebook-pixel-worker.js
 /facebook-pixel.js
 /facebook-pixel.js$domain=lit.link
@@ -2369,6 +2372,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /googleana.js
 /googleanalytics.js
 /googleanalytics.js$3p
+/googlesitekit-events-
 /googletag.js
 /googletagmanageranalytics.js
 /googletrack.js
@@ -2559,6 +2563,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /intercept/intercept.js
 /internal-stats-lite/p.php?
 /internal-stats/pixel/*
+/iokarsten/event
 /iomm/latest/bootstrap/*
 /ipdvdc.min.js
 /ips-invite.iperceptions.com/*
@@ -3262,6 +3267,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /pixLogVisit.
 /pixall.min.js
 /pixel-caffeine/build/frontend.js
+/pixel-events.js
 /pixel-manager.js?
 /pixel-page.html
 /pixel-prod.
@@ -3283,13 +3289,13 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /pixel/?block_id=*&hash=*&host=
 /pixel/email/*$image
 /pixel/impression^
+/pixel/ndp.js
 /pixel/nvrwe?
 /pixel/sbs?
 /pixel/view?
 /pixel/visit?
 /pixel2.gif?
 /pixel?cid=
-/pixel?clientId=
 /pixel?tag=
 /pixelNew.js
 /pixel_V2.js
@@ -4488,6 +4494,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /web-pixel-shopify-custom-pixel@
 /web-pixels@*/web-pixel-*/sandbox/modern/*
 /web-vitals-analytics.js
+/web-vitals-ga4.js
 /web-vitals-tracker.js
 /web-vitals-with-attribution.js
 /web-vitals.iife.js
@@ -29856,6 +29863,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 @@||microsoft.com/click/services/RioTracking2.js
 @@||middleware.p7s1.io/galileo/v1/player/metadata/$domain=galileo.tv
 @@||middleware.p7s1.io/galileo/v1/tracking$domain=galileo.tv
+@@||miguvideo.com/mgs/websitev3/prd/*/js/fingerprint.js$domain=miguvideo.com
 @@||milb.com/shared/scripts/bam.tracking.js
 @@||mixpanel.com/public/$subdocument,domain=iframely.net
 @@||mixpanel.com/track/?data=$xmlhttprequest,domain=eloan.co.il
@@ -30208,10 +30216,11 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 @@||rtoaster.jp^$domain=attenir.co.jp
 @@||rtoaster.jp^$script,domain=animate-onlineshop.jp|brainpad.co.jp|hikaritv.net|lexus.jp|peachjohn.co.jp|rurubu.jp|melonbooks.co.jp
 @@||rtoaster.jp^$script,domain=cecile.co.jp
-@@||rtoaster.jp^$script,domain=cecile.co.jp|ec-store.net|jreastmall.com|lexus.jp|melonbooks.co.jp|nitori-net.jp
+@@||rtoaster.jp^$script,domain=cecile.co.jp|ec-store.net|jreastmall.com|lexus.jp|melonbooks.co.jp|nishikawa1566.com|nitori-net.jp
 @@||rtoaster.jp^$script,domain=ec-store.net
 @@||rtoaster.jp^$script,domain=jreastmall.com
 @@||rtoaster.jp^$script,domain=kanaloco.jp
+@@||rtoaster.jp^$script,domain=nishikawa1566.com
 @@||rtoaster.jp^$script,domain=nitori-net.jp
 @@||rtoaster.jp^$script,domain=store.united-arrows.co.jp
 @@||rtr-vesti.ru/pvc_cdn/js/stat.js$domain=player.vgtrk.com
@@ -374930,6 +374939,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||.gif?stat=open^
 ||.hash.outbound-links.js^
 ||.hit.stat24^
+||.js?analyticscommon=^
 ||.js?id=gtm-^
 ||.outbound-links.file-downloads.js^
 ||.outbound-links.tagged-events.js^
@@ -383060,6 +383070,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||almeidanascimento.anunciojuridico.com.br^
 ||almhhn.pet-friends.co.kr^
 ||almondbuns.com^
+||almostunited.com^
 ||alnop.skidznyc.com^
 ||alo.alohii.com^
 ||alocdn.com^$3p
@@ -386325,6 +386336,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.contentpass.net/analytics
 ||api.contentpass.net/stats^
 ||api.controlenamao.com.br^
+||api.cookiewow.com/api/v1/page_views
 ||api.cookist.it/views/
 ||api.coolsturando.com.br^
 ||api.corisjulis.com.br^
@@ -391892,6 +391904,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bison.ainslieart.com^
 ||bison.stuffmatic.com^
 ||bison.weitweit.at^
+||bisontanks.com^
 ||bisrtb.vidazoo.com^
 ||bissell.pl/datalayer/index/events
 ||bisto.shinesty.com^
@@ -392270,6 +392283,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bluepontoons.com^
 ||bluevinebooks.com^
 ||blumenwiese.business-db.com^
+||bluntscalpel.com^
 ||blushingbeast.com^
 ||blushingbread.com^
 ||bluvue.actonservice.com^
@@ -394064,6 +394078,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||canopylabs.com^$3p
 ||canopylabs.com^$third-party
 ||canstockphoto.com/server.php?rqst=track
+||cantpass.com^
 ||cantseeme.dapper.agency^
 ||canttouchme.adsimpact.nl^
 ||canttouchme.broring.com^
@@ -399653,6 +399668,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||crnyj.rhymesayers.com^
 ||crnze.premieraircraft.com^
 ||crocetta.viessmann.it^
+||crochetboxes.com^
 ||crochetdivas.com^
 ||crocodile.rapid-sale.co.uk^
 ||crom.spiegelshop.nl^
@@ -407743,6 +407759,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||datafront.co^$third-party
 ||dataga.diviandtamarijnaruba.com^
 ||datagtm.apostou.bet.br^
+||datahighway-web.fancode.com^
 ||datahossistore.hossishop.com^
 ||datahub-srgssr.ch/tracking/
 ||datahub.linkate.me^
@@ -409246,7 +409263,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||directions.mdanderson.org^
 ||directnews.co.uk/feedtrack/
 ||directory.cookieyes.com/api/v*/ip
-||directory.cookieyes.com/api/v1/ip
 ||directory.rottne.com^
 ||directprimal.com^$third-party
 ||directrix.ru^$3p
@@ -417611,6 +417627,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||freezingbuilding.com^
 ||fremont-11-12.net.mydays.de^
 ||fremont-27-14.net.mydays.de^
+||french-stream.net/hists/
 ||frenchgerleman.actonservice.com^
 ||frequentflesh.com^
 ||fresh.brightmeds.com^
@@ -429525,6 +429542,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hubpd.com^$third-party
 ||hubrus.com^$third-party
 ||hubspot.com/analytics/
+||hubspot.com/api/usage-logging/
 ||hubspot.com/collected-forms/$xmlhttprequest,domain=confection.io
 ||hubspot.com/cs/loader-v2.js
 ||hubspot.com/img/trackers/
@@ -459800,6 +459818,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nuvem.kodagroup.com.br^
 ||nuvi.actonservice.com^
 ||nuviatoon.com/nuvia-api/analytics/
+||nuvorel.top/__sr_live/beat
 ||nuwoxw.incanto.eu^
 ||nuxmih.kamada.co.jp^
 ||nuyibu.pieper.de^
@@ -461594,6 +461613,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||orhzm.mythical.com^
 ||oribi.io^$third-party
 ||orientedargument.com^
+||origami-web-visitors.com^$third-party
 ||origin-smetrics.go365.com^
 ||origin-target.humana.com^
 ||origin.dumond.com.br^
@@ -462484,7 +462504,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||panda.unpublished.app^
 ||pandanetwork.club/le/in.php^$3p
 ||pandaproxy.production.cafemedia.com/topics/clickstream-event
-||pandect.es^$third-party
 ||pandg.tapad.com^
 ||pandora.com/ping.txt
 ||panel.bcaeurope.eu^
@@ -468612,6 +468631,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rent.trs-rentelco.com^
 ||rent.valpirent.pt^
 ||rental.skinnerudlejning.dk^
+||rentecdirect.com/lib/rentec/analytics
 ||rentinfinity.com^
 ||rentinfrared.com^
 ||renting.aldautomotive.es^
@@ -470342,6 +470362,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||run.app/events-receiver/get-web-event
 ||run.app/events?cee=
 ||run.app/metrics/
+||run.app/tag.js
 ||run.app/track.js
 ||run.crtx.info/track.min.js
 ||runconverge.com^$third-party
@@ -511342,6 +511363,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tag.leadplace.fr^
 ||tag.lexer.io^
 ||tag.liebscher-bracht.com^
+||tag.lifmo.ai^
 ||tag.littleandlively.com^
 ||tag.livemcq.com^
 ||tag.mabina.it^
@@ -513074,6 +513096,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tele2.actonservice.com^
 ||telecid.ru^
 ||telegraf.detmir-stats.ru^
+||telegram.org/pxl
 ||telegraph.prd.api.discomax.com^
 ||telegraph.prd.api.discoveryplus.com^
 ||telegraph.prd.api.hbomax.com^
