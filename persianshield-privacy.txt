@@ -4,10 +4,10 @@
 ! NO adult content..
 ! Homepage: https://github.com/azadigh/PersianShield
 ! Coded by: github.com/azadigh and t.me/azadi_tg
-! Version: 2026.12.05
-! Last modified: 2026-12-05 06:23:41 UTC
+! Version: 2026.12.06
+! Last modified: 2026-12-06 06:08:45 UTC
 ! Expires: 1 days (update frequency)
-! Total rules: 532,414
+! Total rules: 532,438
 ! File size: 16.8 MB
 ! License: MIT
 !
@@ -1964,6 +1964,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /dynaTraceMonitor?
 /dynamic.ziftsolutions.com/*
 /dynamicyield/*
+/dynatrace.js
 /e.customeriomail.com/e/o/*$image
 /e.emails.*/o/p/*$image
 /e.emails.ugg.com/o/p/*$image
@@ -2155,6 +2156,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /fbpixel.js
 /fcp/v1/i
 /fdmg-tag-manager/tags.js
+/fdn/bootstrap/|$script
 /fe_logger?
 /feature/metrics$xmlhttprequest
 /federated-analytics.all.min.js
@@ -2591,6 +2593,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /jquery.js?*&rx=*&foxtail=$image,1p
 /jquery.trackstar.js
 /js-cdn/scstats.js
+/js-mixpanel-
 /js-repo/elc-service-analytics/*/bundle$domain=origins.com|aveda.com|aveda.com.tr|clinique.com|clinique.com.tr|esteelauder.com|jomalone.com|maccosmetics.com
 /js-responsive/minimal-analytics-$script
 /js-sdk-event.min.js
@@ -354787,7 +354790,7 @@ epicurious.com##+js(set-cookie, FP_visitorID, 1, /, epicurious.com)
 epsilon.click.s11.sfmc-osl.com$image
 ericdraken.com##+js(aopr, dataLayer)
 ericdraken.com##^script[async]
-erogamescape.org,erogamescape.dyndns.org##+js(href-sanitizer, a[href^="https://dlaf.jp/home/dlaf/=/aid/"][href*="/url/http"], /\/url\/(http.+)/ -uricomponent)
+erogamescape.org,erogamescape.dyndns.org##+js(href-sanitizer, a[href^="https://dlaf.jp/"][href*="/url/http"], /\/url\/(http.+)/ -uricomponent)
 erostopics.net###custom_html-137
 erostopics.net###custom_html-81
 erostopics.net###related-box
@@ -389406,6 +389409,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||assets.jolifin.de^
 ||assets.kaiby.sg^
 ||assets.kost1.no^
+||assets.market-storefront.envato-static.com/storefront/assets/gtm_measurements-
 ||assets.mediadelivery.net/rum.js
 ||assets.mediahostingcdn.com^
 ||assets.mikeroulston.com^
@@ -395586,6 +395590,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cdn2.zirhlitoptanmarket.com^
 ||cdn3.net/pixe/
 ||cdn7.baunetz.de^
+||cdnaffs.com^$third-party
 ||cdnappicons.appsflyer.com^
 ||cdncontent.agilegrowth.de^
 ||cdnen.rt.com/static/js/libs/counters.js
@@ -399296,6 +399301,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||countercity.de^$3p
 ||countercity.net^$3p
 ||countercity.net^$third-party
+||countercommon.com^
 ||countergeo.com^$3p
 ||countergeo.com^$third-party
 ||counterland.com^$3p
@@ -401760,6 +401766,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||daib.pl/sweqevub.js
 ||daifez.thebay.com^
 ||daiichi-kamotsu.co.jp/js/google_analytics.js
+||dailybreeze.com/script.js
 ||dailydesigned.com^
 ||dailydevstatus.com/embed/script.js
 ||dailydivision.com^
@@ -401773,6 +401780,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dailymotion.com/logger/
 ||dailymotion.com/logger/*?session_id=
 ||dailymotion.com^*/log/
+||dailynews.com/script.js
 ||dailywire.com/*/v*/analytics/
 ||daimaoh.co.jp/afimp.php
 ||daioncdn.net/events?
@@ -401838,6 +401846,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||daraz.com^$3p
 ||darkartsyoga.com^
 ||darki.sokolovelaw.com^
+||darklinear.net^
 ||darkreader.org/elements/statistics.js
 ||darngavel.com^
 ||darnuid.netflix.com^
@@ -407758,6 +407767,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dataflow.mdrncapital.com^
 ||datafront.co^$third-party
 ||dataga.diviandtamarijnaruba.com^
+||datagrapes.com^
 ||datagtm.apostou.bet.br^
 ||datahighway-web.fancode.com^
 ||datahossistore.hossishop.com^
@@ -409488,7 +409498,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dl2.brandatt.com^
 ||dl8.me/*.gif?
 ||dl8.me^$third-party
-||dlaf.jp/home/dlaf/=/aid/*/url/$urlskip=/\/url\/(http.+)/ -uricomponent
+||dlaf.jp/*/url/http*$urlskip=/\/url\/(http.+)/ -uricomponent
 ||dlblpf.trendhim.at^
 ||dlc.descontooficial.com^
 ||dlc9.destinia.ae^
@@ -410020,6 +410030,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dra.dragonwash.ro^
 ||dragate-in-dc.heytapmobile.com^
 ||dragate.dc.oppomobile.com^
+||dragcal.com^
 ||dragon.codemakes.art^
 ||dragon.ecoshop.ee^
 ||dragon.pdf2go.com/api/bat|
@@ -411251,6 +411262,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||easeus.com/default/js/marketing.js
 ||easeus.com/default/js/sensorsdata/
 ||easeus.com/proxydirectory/*/pageInfo
+||eastbaytimes.com/script.js
 ||eastcapelots.com^
 ||easter-analytics.com^
 ||eastern2.secureforms.mcafee.com^
@@ -447345,6 +447357,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||m700.bigrapidsnews.com^
 ||m7c0p.freshnrebel.com^
 ||m821.saratogian.com^
+||m869.presstelegram.com/script.js
 ||m886.kmbc.com^
 ||ma-adx.ctrip.com^
 ||ma-iphsubmp-lapp50.net.mydays.de^
@@ -451884,6 +451897,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mercury.jd.com/log.gif
 ||mercury.jd.com^
 ||mercuryace.com^
+||mercurynews.com/script.js
 ||meremark.com^
 ||mereni.boutiq.cz^
 ||mereni.buldok-marketing.cz^
@@ -451904,8 +451918,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||meres.vikingo.hu^
 ||merklesearch.com/merkle_track.js
 ||merkur.de/_cua.html
-||merkur.de/bi/doop/
-||merkur.de/fdn/bootstrap/$script,1p
 ||merkur.met.vgwort.de^
 ||merpm.sokolovelaw.com^
 ||merriam-webster.com/lapi/v1/mwol-search/stats/lookup
@@ -456770,6 +456782,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||moxycarts-ss.checkoutera.com^
 ||moygic.kamtechsolar.com^
 ||mozilla.org/media/js/firefox_new_pixel.
+||mozilla.org/media/js/gtm-snippet.
 ||mozilla.org/page/*/open.gif$third-party
 ||mp-gb-sdklog.kurogames.net^
 ||mp.cwtv.com^
@@ -463180,6 +463193,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||partycharge.com^
 ||paruvendu.fr/*/stats/
 ||parves.doctorshopbd.com^
+||pasadenastarnews.com/script.js
 ||paskibra.dewapecah1.com^
 ||pass-1234.com^$3p
 ||pass-1234.com^$third-party
@@ -465458,6 +465472,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||presentationtracking.netflix.com^
 ||presetrabbits.com^
 ||presscoder.com^
+||pressenterprise.com/script.js
 ||pressjack.com/analyticsProvider/getAnalytics/
 ||presspage.com/statistics/
 ||pressplay.cc/marketing/event
@@ -468337,6 +468352,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||redirectvirusgoogle.net.mydays.de^
 ||redistats.com^$3p
 ||redistats.com^$third-party
+||redlandsdailyfacts.com/script.js
 ||redlion.actonservice.com^
 ||redmaceta.com^
 ||redmillgroup.com^
@@ -472280,6 +472296,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sandboxbid.com^
 ||sandboxsectrk.veracity.com^
 ||sanders.sanderswellnesslayton.com^
+||sandiegouniontribune.com/script.js
 ||sandpad.bushheritage.org.au^
 ||sandshredder.com^
 ||sandstrophies.com^
@@ -472486,6 +472503,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sbpiu.prospectingondemand.com^
 ||sbpzeq.lululemon.com.au^
 ||sbrands.lookfantastic.com^
+||sbsun.com/script.js
 ||sbttlj.togetter.com^
 ||sbvpn.gshock.com^
 ||sbvsb.inspiranzadesigns.com^
@@ -481606,6 +481624,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sgudvf.hana-haru.com^
 ||sguuu.hucklebeefarms.com^
 ||sgvbga.musports.co.kr^
+||sgvtribune.com/script.js
 ||sgw-analytics.panasonic.com^
 ||sgw.alomgyar.hu^
 ||sgw.museummidtjylland.dk^
@@ -481800,6 +481819,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sheep.tomfyfe.com^
 ||sheep.vaxstandby.com^
 ||sheeta.nrj-play.fr^
+||sheets.works/api/track
 ||shein.com/image/cookieId.html
 ||shelbypublishing.actonservice.com^
 ||shell-recharge.tupinambaenergia.com.br^
@@ -506071,6 +506091,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stats.bikeschool.co.za^
 ||stats.bildconnect.de^
 ||stats.bimbase.nl^
+||stats.bingr.one^
 ||stats.bio.link/api/event/pageView?
 ||stats.birdhaus.store^
 ||stats.birgun.net^
@@ -508998,6 +509019,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||subseasecurity.com^
 ||subsequent.edelstahl-tuerklingel.de^
 ||subsidies.pnoconsultants.com^
+||subsplease.org/analytics
 ||substack.com/api/v1/firehose/batch
 ||substantialgrade.com^
 ||substation.confection.io^
@@ -528001,6 +528023,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||whitepapers.rockwellautomation.com^
 ||whitepixel.com^$3p
 ||whitepixel.com^$third-party
+||whittierdailynews.com/script.js
 ||whktr.runrocknroll.com^
 ||whm.eyecarebeautytips.com^
 ||whmdrv.marpple.com^
@@ -528611,6 +528634,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wst.brunabiscalchini.com.br^
 ||wstat.ozon.ru^
 ||wstats.ageverif.com^
+||wstats.cyou^
 ||wstats.e-wok.tv^
 ||wstats.gameblog.fr^
 ||wstats.slashed.cloud^
