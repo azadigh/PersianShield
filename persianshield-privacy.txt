@@ -4,10 +4,10 @@
 ! NO adult content..
 ! Homepage: https://github.com/azadigh/PersianShield
 ! Coded by: github.com/azadigh and t.me/azadi_tg
-! Version: 2026.12.16
-! Last modified: 2026-12-16 11:12:37 UTC
+! Version: 2026.12.17
+! Last modified: 2026-12-17 04:53:40 UTC
 ! Expires: 1 days (update frequency)
-! Total rules: 577,781
+! Total rules: 577,798
 ! File size: 18.3 MB
 ! License: MIT
 !
@@ -3759,6 +3759,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /si-tracking.
 /sig/1?domain=
 /silveregg/js/cookie_lib.js
+/simple.gif?*&hostname=$image
 /simpleEulerian.
 /simple_reach.js
 /simtracker.min.js
@@ -4368,6 +4369,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /urchin.html?
 /urchin.js
 /us.list-manage.com^*?e=*&c2id=$image
+/us.list-manage.com^*?i=$image
 /usage/Clickstream?
 /usage/ReportEvent?
 /use1-track.atlassian.com/*
@@ -29347,6 +29349,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 @@||googletagmanager.com/gtm.js$domain=jreastmall.com
 @@||googletagmanager.com/gtm.js$domain=juffing.at
 @@||googletagmanager.com/gtm.js$domain=kakuyomu.jp
+@@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 @@||googletagmanager.com/gtm.js$domain=keramundo-onlineshop.de
 @@||googletagmanager.com/gtm.js$domain=kfc.co.jp
 @@||googletagmanager.com/gtm.js$domain=kitamura.jp|net-chuko.com
@@ -38140,6 +38143,7 @@ dan.webspecmail.com$image
 danbury.townsquaremedia.info$image
 danbury.townsquarenewsletters.com$image
 danslescoulisses.com##+js(remove-cookie, /^_pubcid/, when, scroll keydown)
+danslescoulisses.com,kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift|\|pubads|blocker/)
 darntough.com##+js(remove-cookie, /ph_phc|remark_lead/, when, scroll keydown)
 darntough.com##+js(set-local-storage-item, remark_lead, $remove$)
 darntough.com##+js(set-session-storage-item, /^ph_phc/, $remove$)
@@ -396429,7 +396433,6 @@ kibana.blackafrican.co.za$image
 kibana.moseasia.com$image
 kick.com##+js(no-setTimeout-if, startBeaconSending)
 kick.com##+js(prevent-fetch, litix.io)
-kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift/)
 kikaku.verwin.com$image
 killeentemple.townsquaremedia.info$image
 kimbino.bg,kimbino.ro##+js(remove-cookie, kim-tracker-uid)
@@ -422500,6 +422503,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||agi-static.indiatimes.com^
 ||agilecrm.com^$third-party
 ||agileformer.com^
+||agilesrv.com^
 ||agilesrv.com^$third-party
 ||agility.cartoonnetwork.com^
 ||agility.cnn.com^
@@ -426898,6 +426902,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.chavedeleiturabiblica.com.br^
 ||api.chef-daily.com^
 ||api.chien-heureux.fr^
+||api.chzzk.naver.com/service/live-status
+||api.cian.ru/browser-telemetry/v*/send-log/
 ||api.cian.ru/browser-telemetry/v*/send-stats/
 ||api.cian.ru/ebc-analytics/
 ||api.ciganosdotarot.com.br^
@@ -431959,6 +431965,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bento.agoda.com^
 ||bentonow.com^$third-party
 ||benytv.nomadeshop.com^
+||benzinga.com/www/data_collector
 ||beoecomapim.bang-olufsen.com^
 ||beoofo.pairs.lv^
 ||beoyzz.parfymonline.se^
@@ -436326,7 +436333,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cdn.taboola.com/libtrc/animeyttv/loader.js
 ||cdn.talismania1.cz^
 ||cdn.tdimetoden.dk^
-||cdn.tds.bid/bid.js
 ||cdn.tebilisim.com/analytics.js
 ||cdn.teleportapi.com^$3p
 ||cdn.tercept.com^$3p
@@ -436826,6 +436832,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||checkout.com/logger/
 ||checkout.com/logging
 ||checkout.paze.com/api/v*/logging/logEvent
+||checkout.tabby.ai/dp-event-collector/
 ||checkoutshopper-live.adyen.com/checkoutshopper/*/analytics
 ||checkpointcharlie.heizung.de^
 ||checkreferrer.io^$third-party
@@ -451035,6 +451042,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||downpayment.fernsby.com^
 ||downtownit.actonservice.com^
 ||dozententag.ni.com^
+||dp-collect.elementagames.com^
 ||dp.alma.iltalehti.fi/v1/cookie
 ||dp.casa.it^
 ||dp.idealista-assicurazioni.it^
@@ -456109,6 +456117,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||evt.ilovepdf.com^
 ||evt.mrandmrssmith.com^
 ||evt.mxplay.com^
+||evt.red-conversion.com^
 ||evtai.coegawear.com^
 ||evthz.maisonmiru.com^
 ||evts.ecocart.io^
@@ -479774,6 +479783,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||linking.venueapp-system.com^
 ||linkinprofile.com/api/v1/raw_page_view_stats
 ||linklog.tiagorangel.com/api/script.js
+||linkmil.com^
 ||linkort.insights.md^
 ||linkortdev.insights.md^
 ||linkprod.sprive.com^
@@ -487492,6 +487502,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||log.easy39.com^
 ||log.ecgh.dk^
 ||log.edidomus.it^
+||log.elementagames.com^
 ||log.enuri.com^
 ||log.espn.com^
 ||log.estand.jp^
@@ -498938,6 +498949,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mindtake.com^$third-party
 ||mindwerk.net/zaehlpixel.php?
 ||mine.nahnoji.cz^
+||minedcoins.com^
 ||mineinvoice.com^
 ||minerad.com^
 ||minero-proxy-*.sh^$third-party
@@ -500399,6 +500411,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mukbom.paperlanternstore.com^
 ||mule.caddyserver.com^
 ||mule.pricelessai.com^
+||muleoutlaw.com^
 ||multicounter.de^$third-party
 ||multimedia.netplusentremont.ch^
 ||multiup.us/cdn-cgi/trace
@@ -509934,6 +509947,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||px.srvcs.tumblr.com^
 ||px.staticfiles.at^
 ||px.staticfiles.at^$3p
+||px.tds.bid^
 ||px.ucweb.com^
 ||px.wp.pl^
 ||px.wpk.quark.cn^
@@ -511303,6 +511317,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||raygun.io/ping?
 ||rayn.io/contextual_targeting
 ||rays-counter.com^$third-party
+||razi.sa/_app/e/api/s/track
 ||razon.saree02.com^
 ||razorpay.com/build/analytics-sdk/
 ||razorpay.com/build/razor-analytics/
@@ -511538,6 +511553,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||realsolutions.americanexpress.se^
 ||realtime-logger.production-public.tubi.io^
 ||realtime-profiling.datarize.ai^
+||realtime-signalr.roblox.com^
 ||realtime.bbcl.cl^
 ||realtimeanalytics.yext.com^
 ||realtimely.io^
@@ -549573,6 +549589,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||static.cascadiartpwatch.ca^
 ||static.casinodinheirorealpt.com^
 ||static.cdn-cian.ru/frontend/ca/ca.js
+||static.cdn-cian.ru/frontend/frontend-sdk/analytics/ca.v*.js
 ||static.cdn-cian.ru/frontend/frontend-sdk/system-logger/global-system-logger*.js
 ||static.chartbeat.com/js/chartbeat_brightcove_plugin.js$script,redirect=noop.js,important,domain=m2o.it|deejay.it|capital.it
 ||static.cloud.sbs.co.kr/common/js/*/sbs_log_module.min.js
@@ -557916,7 +557933,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||telemetry.vtex.com^
 ||telemetry.webasto.com^
 ||telemetry.zoom.us^
-||telemetrydeck.com^
+||telemetrydeck.com^$3p
 ||telephoneapparatus.com^
 ||teleport.soom.la^
 ||telerama.fr/*&ptag=
