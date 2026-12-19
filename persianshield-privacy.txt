@@ -4,10 +4,10 @@
 ! NO adult content..
 ! Homepage: https://github.com/azadigh/PersianShield
 ! Coded by: github.com/azadigh and t.me/azadi_tg
-! Version: 2026.12.18
-! Last modified: 2026-12-18 04:14:05 UTC
+! Version: 2026.12.19
+! Last modified: 2026-12-19 04:08:39 UTC
 ! Expires: 1 days (update frequency)
-! Total rules: 577,822
+! Total rules: 577,835
 ! File size: 18.3 MB
 ! License: MIT
 !
@@ -368,6 +368,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 -events-collector.spot.im^
 -google-analytics/$3p,domain=~wordpress.org|~brookson.co.uk
 -google-analytics/$domain=~wordpress.org,badfilter
+-inapps.appsflyersdk.com^
 -logging.nextmedia.com^
 -logsdk.kwai-pro.com^
 -pcre-js-gen.herokuapp.com/tracking-event|
@@ -702,6 +703,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 .umusic-online.com^*/o.gif
 .useinsider.com/pixel?$image
 .vzbv.de/-open2/$image
+.vzbv.de/-open3/$image
 .warehousefashion.com/warehouse/e/$image
 .washingtonpost.com%2Fq%2F*$image
 .washingtonpost.com/q/$image
@@ -972,6 +974,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /^https:\/\/www\.primevideo\.com\/(?:detail|help|offers)[^=]*?\/ref=/$doc,to=primevideo.com,uritransform=/\/ref=[^\/?#]+//
 /^https:\/\/www\.purevpn\.[a-z]+\/[a-z0-9]{7}\/$/$script
 /^https:\/\/www\.totaljobs\.com\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+/$script,xhr,domain=totaljobs.com
+/^https:\/\/www\.upday\.com\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]\.js$/$script,match-case,domain=upday.com
 /^https:\/\/www\.vogue\.com\/[-\w]{120,}$/$script,1p,strict1p,domain=vogue.com
 /^https?:\/\/(?!assets|script|static)(?:[0-9a-z]{10,13}|[0-9a-z]{6})\.[0-9A-Za-z.\-_]+\/(?=[0-9a-z+\/\-]*[A-Z])[0-9A-Za-z+\/\-]{80,106}$/$match-case,script,~3p
 /^https?:\/\/(?!assets|script|static)(?:[0-9a-z]{10,13}|[0-9a-z]{6})\.[0-9A-Za-z.\-_]+\/(?=[0-9a-z+\/\-]*[A-Z])[0-9A-Za-z+\/\-]{80,106}$/$script,1p,match-case,strict3p
@@ -420196,6 +420199,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ab.vmmad.dk^
 ||abadis.ir/ajaxcmd/setvisit/
 ||abastur.ubmmexico.com^
+||abbeybricks.com^
 ||abbqns.gowabi.com^
 ||abbserver.globalbookpublishing.com^
 ||abc.3starcosmetics.com^
@@ -431845,6 +431849,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||beam.telegram.hr^
 ||beam.telex.hu^
 ||beamanalytics.b-cdn.net^
+||beamboons.com^
 ||beampulse.com^$third-party
 ||beamvolcano.com^
 ||beancontrol.com^
@@ -432835,6 +432840,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||blinkstest.mindoktor.se^
 ||blip.bizrate.com^$script
 ||blisscalendar.com^
+||blissfulbackyard.com^
 ||blissfulcrescendo.com^
 ||blissfullagoon.com^
 ||blisspointmedia.com^$third-party
@@ -437877,6 +437883,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cloudwp.io^
 ||cloudx.io^
 ||cloudzilla.ai/ingest/
+||clovehall.com^
 ||clover.luckycharmgold.com^
 ||cloverkeys.com^
 ||cloverleaf.infor.com^
@@ -441824,6 +441831,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||d.footballgadgets.shop^
 ||d.formulafina.com^
 ||d.forwardmarketing.nl^
+||d.fredrin.com^
 ||d.futureofbiohacking.com^
 ||d.gaertenundmehr.ch^
 ||d.gaertner-harry-poetschke.de^
@@ -458986,6 +458994,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||freshlyhuman.com^
 ||freshmarketer.com^$3p
 ||freshmarketer.com^$third-party
+||freshoutlook.net^
 ||freshplum.com^$third-party
 ||freshrelevance.com^$third-party
 ||fresnel-events.vimeocdn.com^
@@ -469811,6 +469820,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||herbgreencolumn.com^
 ||herbstarsbuilding.com^
 ||heredomain.stape.dev^
+||hermes-api.learnings.ai^
 ||hermes-api.net.mydays.de^
 ||hermes.allo-media.net^
 ||hermes.jd.com^
@@ -474379,6 +474389,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||insights.personified.tech^
 ||insights.petwellbeing.com^
 ||insights.pharma-news-insights.com^
+||insights.pickr.com.au^
 ||insights.playpilot.net^
 ||insights.primodesigns.net^
 ||insights.prophet.com^
@@ -476679,6 +476690,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||kameleoon.com^$third-party
 ||kameleoon.eu^$3p
 ||kameleoon.eu^$third-party
+||kameleoon.io/active-script/event?
 ||kameleoon.io/visit/
 ||kameleoon.io^
 ||kamelot.smclub.com.br^
@@ -480239,7 +480251,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lkjtdydert.deutsche-seniorenbetreuung.de^
 ||lkkqmp.partners-finances.pt^
 ||lkksdgme.homeratessaver.com^
-||lklfwu-inapps.appsflyersdk.com^
 ||lkluoz.saraceniwines.com^
 ||lklzo.demandflow.ai^
 ||lkmaev.footway.ie^
@@ -488512,6 +488523,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||luhhbq.abhplus.com^
 ||luhoio.zum.com^
 ||luid-inzicht.kunststofkozijn.nl^
+||luigisbox.tech^$third-party
 ||luis.armedion.de^
 ||luisaviaroma.com/dynamic/log
 ||luizherminiocapi.reformadigital.org^
@@ -557476,6 +557488,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tc.europcar.es^
 ||tc.geniusmonkey.com^
 ||tc.mnbvcxzq.com^
+||tc.prusa3d.com^
 ||tc.tradetracker.net/*^u=http$doc,urlskip=?u
 ||tc.trustedcollection.com^
 ||tc.v4company.com^
