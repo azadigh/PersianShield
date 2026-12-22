@@ -4,10 +4,10 @@
 ! NO adult content..
 ! Homepage: https://github.com/azadigh/PersianShield
 ! Coded by: github.com/azadigh and t.me/azadi_tg
-! Version: 2026.12.21
-! Last modified: 2026-12-21 04:19:48 UTC
+! Version: 2026.12.22
+! Last modified: 2026-12-22 05:46:44 UTC
 ! Expires: 1 days (update frequency)
-! Total rules: 577,858
+! Total rules: 577,881
 ! File size: 18.3 MB
 ! License: MIT
 !
@@ -28706,6 +28706,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 @@||deals.nextag.com^*/ClickTracker.jsp
 @@||debenhams.com/foresee/foresee-trigger.js
 @@||dekra-akademie.de/resource/*/eCom_FrontendV3/assets/js/gtm.js$~third-party
+@@||delivery.rocketcdn.me/wp-content/cache/min/1/wp-content/themes/gurus/elements/widgets/js/counter.js$script,domain=go-next.de
 @@||delivery.satr.jp^$script,domain=mieru-ca.com
 @@||delta.com/dlhome/ruxitagentjs$~third-party
 @@||descopera.ro/js/addLinkerEvents-ga.js
@@ -31900,6 +31901,7 @@ cbc.irisworschech.de$image
 cbsnews.com##+js(remove-cookie, fly_vid, when, scroll keydown)
 cbsnews.com##+js(set-local-storage-item, /fmscw_resp|intercom/, $remove$)
 cbsnews.com##+js(set-session-storage-item, CBSNEWS.features.fms-params, $remove$)
+cbssports.com##+js(rmnt, script, loadAdmiralScript)
 cbssports.com##.taboola-recommends
 cbssports.com,gbatemp.net,news.com.au,pcworld.com,usatoday.com##+js(set, admiral, noopFunc)
 ccc.schoolsparrow.com$image
@@ -414872,9 +414874,10 @@ wwwold.pages.s11.sfmc-osl.com$image
 wwwstg.click.s11.sfmc-osl.com$image
 wwwtest.1897pentagram.com$image
 x.com##+js(no-fetch-if, method:/POST/i timeline.json)
+x.com##+js(no-fetch-if, viewer.json)
 x.com##+js(no-fetch-if, viewer_context.json)
-x.com##+js(no-xhr-if, /api/1.1/flow/viewer.json)
 x.com##+js(no-xhr-if, method:/POST/i timeline.json)
+x.com##+js(no-xhr-if, viewer.json)
 x.com##+js(no-xhr-if, viewer_context.json)
 x.com##+js(prevent-fetch, /i/api/1.1/flow/viewer.json)
 x.com##+js(proxy-apply-config, {"skipToString":true})
@@ -425950,6 +425953,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||analytics.tv-kast.nl^
 ||analytics.tver.jp^
 ||analytics.twitter.com/*/adsct?
+||analytics.twitter.com/measurement/personalization_id_sync
 ||analytics.typesite.io^
 ||analytics.ubports.com^
 ||analytics.ubs.com^
@@ -431474,6 +431478,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bannerave.com^
 ||banopz.superkancl.cz^
 ||banstat.nadavi.net^
+||banyanweb.com^
 ||baotintuc.vn/scripts/log.js
 ||bapages.carte-gr.total.fr^
 ||bapi-*.moengage.com^
@@ -432947,6 +432952,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bloomreach.co^
 ||bloomreach.com/js/brweb.min.js
 ||bloomsend.com^
+||bloomsfair.com^
 ||bloxd.io/social/analytics/
 ||blozoo.info/js/inouttool/
 ||blozoo.info/js/ranktool/
@@ -433238,6 +433244,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||boersennews.de/js/lib/BnPageTracker.js
 ||boewzj.meiji-jisho.com^
 ||bogcig.blockofgear.com^
+||bogusreality.com^
 ||bohee.med-gesund.de^
 ||boil.toshibavarmepumper.no^
 ||boiledegglabs.com^
@@ -433349,6 +433356,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||boost.klientboost.com^
 ||boostbehavior.com^
 ||booster.osnova.io^
+||boosterfunnel.com^
 ||boostog.net/visitor/
 ||bootbarn.com/on/demandware.store/Sites-bootbarn_us-Site/default/GoogleTagManagerServer-GetDataLayer
 ||bopmkf.lolahome.es^
@@ -435816,6 +435824,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cauldronfest.com^
 ||causecherry.com^
 ||causecherry.com^$3p
+||causeguru.com^
 ||cautiouscherries.com^
 ||cautiouscrate.com^
 ||cautiouscredit.com^
@@ -438720,6 +438729,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||collector.power.dk^
 ||collector.power.fi^
 ||collector.prod.expedia.com^
+||collector.pulse-internal-pre.schibsted.io^
 ||collector.quillbot.com^
 ||collector.quizzop.com^
 ||collector.reelevant.com^
@@ -449088,6 +449098,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dc.reiseversicherung.de^
 ||dc.repsol.com^
 ||dc.repsol.es^
+||dc.schibsted.io^
 ||dc.services.visualstudio.com/*/track
 ||dc.stenaline.co.uk^
 ||dc.stenaline.com^
@@ -450446,6 +450457,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||discovery.newspic.kr^
 ||discreetfield.com^
 ||discreetquarter.com^
+||discusfishinfo.com^
 ||dismas.novusordowatch.org^
 ||disney.net.mydays.de^
 ||dispatcher.upmc.uc.cn^
@@ -452172,6 +452184,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||e.gettyimages.nl^
 ||e.gettyimages.pt^
 ||e.heimat.style^
+||e.higgsfield.ai^
 ||e.homeenergyatlas.com^
 ||e.houses-for-sale.co.il^
 ||e.incomestories.org^
@@ -453240,6 +453253,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||education.ricoh.ch^
 ||education.ricoh.fr^
 ||education.velocify.com^
+||educationbyte.com^
 ||educationcar.com^
 ||educationlink.clear360.com^
 ||educontinua.javeriana.edu.co^
@@ -456286,6 +456300,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||exhibition.edm.globalsources.com^
 ||exhibitsneeze.com^
 ||eximius.epoise.com^
+||existholistic.com^
 ||exitachieve.myre.io^
 ||exitbee.com^$3p
 ||exitblocked.com^
@@ -457500,6 +457515,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||finance.siemens-info.com^
 ||finance.stockwire.de^
 ||financefear.com^
+||financepunch.com^
 ||financialeducation-info.uchicago.edu^
 ||financialservices.nada.org^
 ||financialservices.teranet.ca^
@@ -457811,6 +457827,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||five.zesminakter.com^
 ||five.zunezbd.com^
 ||fivebigbooms.cashed.gg^
+||fivebits.net^
 ||fiveplusthree.com^
 ||fiverr.com/api/v1/activities
 ||fiverr.com/px/client/PXK3bezZfO/main.min.js
@@ -459655,6 +459672,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||g2575096355.co^
 ||g2insights-cdn.azureedge.net^
 ||g2insights-fd-a0gpgwa4fycxd9d4.z01.azurefd.net^
+||g4blin.ru^
 ||g4p.redtram.com^
 ||g594253006.co^
 ||g5hvff5.chatwerk.de^
@@ -512949,6 +512967,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rmcje.remedymeds.com^
 ||rmdvca.belvilla.de^
 ||rmdwf.franciskurkdjian.com^
+||rmetrics.ru^
 ||rmfah.guudies.co^
 ||rmffg.tadibrothers.com^
 ||rmgdapfnccsharpprd.azurewebsites.net^
@@ -551406,6 +551425,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stats.mycars254.co.ke^
 ||stats.myfidm.fidm.edu^
 ||stats.myherocard.com^
+||stats.myibtimes.com^
 ||stats.mykiwi.blog^
 ||stats.mylittletrivia.com^
 ||stats.myserverhome.de^
@@ -558036,6 +558056,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||temu.com/api/faas-abtest-server/firefly-api/exp-config
 ||tenaciousd.zeeprime.com.br^
 ||tenant-content.apm.appfolio-analytics.com^
+||tenbizt.com/w3v.gif?
+||tenbizt.com/w3v?
+||tenbizt.com/wp-content/mu-plugins/pvc-fast/count.php
 ||tencentcs.com/structuredlog?
 ||tend-table.com/cgi-bin/WebLog.dll
 ||tend.io^$third-party
