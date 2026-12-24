@@ -4,10 +4,10 @@
 ! NO adult content..
 ! Homepage: https://github.com/azadigh/PersianShield
 ! Coded by: github.com/azadigh and t.me/azadi_tg
-! Version: 2026.12.23
-! Last modified: 2026-12-23 05:00:21 UTC
+! Version: 2026.12.24
+! Last modified: 2026-12-24 05:07:46 UTC
 ! Expires: 1 days (update frequency)
-! Total rules: 577,904
+! Total rules: 577,938
 ! File size: 18.3 MB
 ! License: MIT
 !
@@ -42,6 +42,8 @@
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
 $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vidoza.net
 $doc,removeparam=s_cid
+$domain=gettr.com|raycast.com,permissions=local-network=()
+$domain=gettr.com|raycast.com,permissions=loopback-network=()
 $domain=nzherald.co.nz,permissions=geolocation=()
 $removeparam=__hsfp
 $removeparam=__hssc
@@ -1236,6 +1238,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /analytics/clientlibs/sitecatalyst/tracking.
 /analytics/collect?
 /analytics/comscore.js
+/analytics/data-collector.
 /analytics/dist/analytics.min.js
 /analytics/embed/*
 /analytics/event$domain=~app.diagrams.net
@@ -1365,6 +1368,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 /api/videos/*/embed/heartbeat|$xhr
 /api/videos/*/embed/view|$xhr
 /api/videos/*/view$xhr,method=post,1p,domain=chaturflix.cam|striphub.cam
+/api/view$method=post,xhr,ping,domain=vidhigh-play.com|vidhigh-player.com|vidhigh-embed.com
 /api/viewcontent.php?
 /api/web/v1/tracker$ping
 /api_adlog.php?
@@ -28806,6 +28810,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 @@||ensighten.com^*/code/$script
 @@||ensighten.com^*/scode/$script,domain=norton.com
 @@||ensighten.com^*/serverComponent.php?$script
+@@||eportal.pmf.uns.ac.rs/app/js/modules/piwik.js$script,domain=uns.ac.rs
 @@||epstore.com/file_includes.php?path=*/pageview.js$script,~third-party
 @@||equifaxps.122.2o7.net^
 @@||espn.com/b/ss/$domain=espn.com
@@ -30133,6 +30138,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 @@||paypal.com/xoplatform/logger/api/logger$domain=play.leagueofkingdoms.com
 @@||paypalobjects.com/*/pageView.js$script,domain=paypal.com
 @@||paypalobjects.com/web/*/gAnalytics.js$script,domain=paypal.com
+@@||pc.wooricard.com/dcpc/js/cmn/nlogger.js$~third-party
 @@||pccomponentes.tt.omtrdc.net/rest/v*/delivery?$domain=pccomponentes.com
 @@||pcgames.de/webservices/remoteModulesTracker.php
 @@||pcoptimizedsettings.com/wp-content/plugins/koko-analytics/$~third-party
@@ -30524,6 +30530,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 @@||sstats.omahasteaks.com/b/ss/
 @@||st-*.dynamicyield.com/spa/json?sec=$domain=platekompaniet.no
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
+@@||st-*.dynamicyield.com/st/$domain=platekompaniet.no
 @@||st-*.dynamicyield.com/st?$script,domain=easytoys.pl|easytoys.nl|easytoys.be|easytoys.es|easytoys.it
 @@||st-*.dynamicyield.com/st?sec=$domain=platekompaniet.no
 @@||st-eu.dynamicyield.com/st$domain=amorelie.de
@@ -424572,6 +424579,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||analytics.footballdb.com^
 ||analytics.forbetterorworseontbs.com^
 ||analytics.foresee.com^
+||analytics.formassembly.com^
 ||analytics.formelumo.com^
 ||analytics.formstack.com^
 ||analytics.foroslens.gr^
@@ -426710,6 +426718,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.almahinstituto.com.br^
 ||api.almatorcedor.com.br^
 ||api.almatricolor.com.br^
+||api.alphasquare.co.kr/alphaquest/v1/alphaquests/visits|
+||api.alphasquare.co.kr/insight/v1/posts/increase-view-count|
+||api.alphasquare.co.kr/unleash/proxy/client/metrics|
 ||api.alpinefunded.com^
 ||api.altocalcados.com.br^
 ||api.alvestrader.com^
@@ -430182,6 +430193,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||assets.velantimilano.com^
 ||assets.versus.io/js/prebid-
 ||assets.vidora.com/*/validate?api_key=
+||assets.voyado.com/jsfiles/analytics_*.min.js
 ||assets.vspatelier.com^
 ||assets.vspatelier.de^
 ||assets.wonderluck1.cz^
@@ -430752,6 +430764,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||automotive.kangan.edu.au^
 ||autonews.ru/redir/stat/
 ||autonotizen.de/user/*/js/galocal.js
+||autoooze.com^
 ||autoowns.com^
 ||autoscout24.de/ArticleList/CustomLogging
 ||autoscout24.de^$ping
@@ -432905,6 +432918,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||blog.count.ly/_/batch
 ||blog.firstminutejournal.com^
 ||blog.germanos.gr/core/*/statistics.php
+||blog.hatena.ne.jp/api/log?
 ||blog.independentupdates.com^
 ||blog.insightledgerjournal.com^
 ||blog.institutorudolph.com.br^
@@ -438441,6 +438455,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||collect.clogauoutlet.co.uk^
 ||collect.cloudsponge.com^
 ||collect.cottona.com^
+||collect.daangn.com^
 ||collect.damaigtm.com^
 ||collect.damaiwizard.com^
 ||collect.dancovershop.com^
@@ -456312,6 +456327,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||exhibitsneeze.com^
 ||eximius.epoise.com^
 ||existholistic.com^
+||existingwell.com^
 ||exitachieve.myre.io^
 ||exitbee.com^$3p
 ||exitblocked.com^
@@ -456464,6 +456480,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||extralocker.com^
 ||extramilefloorcare.ericksonbuilt.com^
 ||extramonies.com^
+||extrataco.com^
 ||extrawatch.com^$3p
 ||extrawatch.com^$third-party
 ||extreme-dm.com^$3p
@@ -457422,6 +457439,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fibroid-gtm.dominionvascularspecialist.com^
 ||fibvg.mathishome.com^
 ||fichub.com/plugins/adobe/lib/$xhr,domain=natgeotv.com,important
+||fictioncoop.com^
 ||fidelity.activate.ensighten.com^
 ||fideuram.it/js/cookie-manager/tracking-scripts.js
 ||fidri.hireagogetter.com^
@@ -457526,6 +457544,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||finance.siemens-info.com^
 ||finance.stockwire.de^
 ||financefear.com^
+||financegrab.com^
 ||financepunch.com^
 ||financialeducation-info.uchicago.edu^
 ||financialservices.nada.org^
@@ -458133,6 +458152,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||flyflightstar.com^
 ||flyingfish.whoisrepresented.org^
 ||flyingpt.com^$third-party
+||flyrighttees.com^
 ||flystranger.com^
 ||flysupercars.com^
 ||flyyoung.net^
@@ -458218,6 +458238,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||foco.veteranodaspromos.com.br^
 ||focus.biggsuccess.com^
 ||focus.met.vgwort.de^
+||focusedrider.com^
 ||focusfitwear.com^
 ||foffz.cameraintelligence.com^
 ||fog.pixual.co^
@@ -458435,6 +458456,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fortbeach.com^
 ||forter.com^$3p
 ||forter.com^$third-party
+||forthsocial.com^
 ||fortnitechat.site^$all
 ||fortunatemark.com^
 ||fortune.com/api/recommendations/feedback/view/
@@ -459059,6 +459081,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||friendbuy.com^$third-party
 ||friendlycrayon.com^
 ||friendlyfold.com^
+||friendlylook.com^
 ||friends.hyll.com^
 ||friends2follow.com/f2fi.php^
 ||frihcl.jothencosmetics.com^
@@ -459918,6 +459941,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||garryslist.org/device_fingerprints
 ||garryslist.org/s/static/array.js
 ||garryslist.org/s/static/web-vitals.js
+||garterbox.com^
 ||garvum.julesb.co.uk^
 ||gary.altsuperstore.com^
 ||gas-sensing.spec-sensors.com^
@@ -461189,6 +461213,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||globalcommunications.sc.com^
 ||globale-analytics-sdk.global-e.com^
 ||globaleloqua.americanexpress.com^
+||globalgloss.com^
 ||globallearningsystems.actonservice.com^
 ||globalmed.actonservice.com^
 ||globalorders.net^
@@ -471406,6 +471431,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ib-ibi.com^$third-party
 ||ib.snssdk.com^
 ||ibamolecular.actonservice.com^
+||ibaotv.com/xhs/c.js^
 ||ibbmfq.decameron.com^
 ||ibbmly.moneymetals.com^
 ||ibclick.stream^
@@ -487861,6 +487887,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||logomet.com^
 ||logperf.vnexpress.net^
 ||logql.yahoo.co.jp^
+||logr-in.com^$third-party
 ||logr-ingest.com^
 ||logr-ingest.com^$third-party
 ||logrcv.adseyeservice.com^
@@ -509090,6 +509117,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||prm.ua/en/events/
 ||prmtch.com^
 ||prmuemtg.kruuse.com^
+||prmutv.co^$3p
 ||prnetwork.de^$3p
 ||prnetwork.de^$third-party
 ||prnx.net^$3p
@@ -510032,6 +510060,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||px.staticfiles.at^$3p
 ||px.tds.bid^
 ||px.ucweb.com^
+||px.washingtonpost.com^
 ||px.wp.pl^
 ||px.wpk.quark.cn^
 ||px.za.zaloapp.com^$3p
@@ -513470,6 +513499,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rt.healthchoices4seniors.com^
 ||rt.healthttpure.online^
 ||rt.healthvswzkitchen.online^
+||rt.hwupgrade.it^
 ||rt.improvetechlife.com^
 ||rt.jbnaturals.com^
 ||rt.jizzy.app^
@@ -533129,6 +533159,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||spicevikings.com^
 ||spicy.timeflic.com^
 ||spicyframes.com^
+||spicyprints.com^
 ||spider-mich.com^$3p
 ||spider-mich.com^$third-party
 ||spider-tracker.xiaohongshu.com^
@@ -549776,6 +549807,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||static.shop-apotheke.com/media/js/shopmonitor3.js
 ||static.shopmy.us/Affiliates/sms_aff_clicktrack.js
 ||static.site24x7rum.jp/beacon/
+||static.slatecdn.net/mixpanel/
 ||static.solarwinds.com/referrer-cookie.js
 ||static.southernpokieslab.com^
 ||static.spankbang.com/static_desktop/gen/*-ai-with-privacy.js
@@ -558566,6 +558598,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||theme.echovisuals.com^
 ||themegoats.com^
 ||themepicker.com^
+||themerun.com^
 ||themescientist.app/*/event.json
 ||themesltd.com/online-users-counter/$third-party
 ||thenextweb.com/geppetto/s.js
@@ -573858,6 +573891,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||workforce-optimization.insperity.com^
 ||workforcetrends.advancedtech.com^
 ||workhorsefunds.com^
+||workingeagle.com^
 ||workoperation.com^
 ||workplace.ricoh.co.uk^
 ||workplace.ricoh.de^
