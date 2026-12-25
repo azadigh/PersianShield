@@ -4,11 +4,11 @@
 ! NO adult content..
 ! Homepage: https://github.com/azadigh/PersianShield
 ! Coded by: github.com/azadigh and t.me/azadi_tg
-! Version: 2026.12.24
-! Last modified: 2026-12-24 05:07:46 UTC
+! Version: 2026.12.25
+! Last modified: 2026-12-25 04:54:04 UTC
 ! Expires: 1 days (update frequency)
-! Total rules: 577,938
-! File size: 18.3 MB
+! Total rules: 577,968
+! File size: 18.4 MB
 ! License: MIT
 !
 ! ==================== SOURCES / CREDITS ====================
@@ -28697,6 +28697,7 @@ $uritransform=/#Echobox=[\d]{10}$//,to=iltalehti.fi|hs.fi
 @@||dcinfos.abtasty.com/geolocAndWeather.php^$domain=tf1.fr
 @@||dd.auspost.com.au/tags.js$script,~third-party
 @@||dd.blackhawknetwork.com.first-party-js.datadome.co^$domain=redeem.rewardlink.com
+@@||dd.blackhawknetwork.com/tags.js$script,domain=kegsteakhouse.cashstar.com
 @@||dd.goflink.com.first-party-js.datadome.co^$domain=goflink.com
 @@||dd.jaycar.com.au.first-party-js.datadome.co^$script,third-party,domain=jaycar.com.au
 @@||dd.qa.moneygram.com.first-party-js.datadome.co^$script,xmlhttprequest,domain=moneygram.com
@@ -414880,10 +414881,10 @@ wwwhost-port001.1897pentagram.com$image
 wwwold.pages.s11.sfmc-osl.com$image
 wwwstg.click.s11.sfmc-osl.com$image
 wwwtest.1897pentagram.com$image
-x.com##+js(no-fetch-if, method:/POST/i timeline.json)
+x.com##+js(no-fetch-if, method:/POST/i /timeline\.json|update\.json/)
 x.com##+js(no-fetch-if, viewer.json)
 x.com##+js(no-fetch-if, viewer_context.json)
-x.com##+js(no-xhr-if, method:/POST/i timeline.json)
+x.com##+js(no-xhr-if, method:/POST/i /timeline\.json|update\.json/)
 x.com##+js(no-xhr-if, viewer.json)
 x.com##+js(no-xhr-if, viewer_context.json)
 x.com##+js(prevent-fetch, /i/api/1.1/flow/viewer.json)
@@ -426774,6 +426775,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.atelierafapicolotto.com.br^
 ||api.atlassian.com/metal/ingest
 ||api.atmosvere.eu/api/*/traffic/*/collect-update
+||api.atomicmail.io/v*/nudges/visit
+||api.atomicmail.io/v*/users/analytics/
 ||api.atrax.com.br^
 ||api.atriadedoconstrutor.com.br^
 ||api.auchan.fr/tracking/
@@ -437297,6 +437300,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||classdojo.com/logs/
 ||classic.comunio.de/external/ct^
 ||classicnotebook.com^
+||classicrank.com/api/hi?
+||classicrank.com/assets/cr-analytics.js^
 ||classify-app-in.allawnos.com^
 ||classistatic.com^*/js/lib/prebid-7.5.0.min.js$script,domain=kijiji.ca
 ||classroominc.actonservice.com^
@@ -439483,6 +439488,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||consents.ajobootcampvlab1.netbuildertraining.com^
 ||conservativebrief.com/18ep/
 ||console-telemetry.oci.oraclecloud.com^
+||console.api.aws/telemetry/
+||console.aws.a2z.com/telemetry/
+||console.aws.amazon.com/panoramaroute|
 ||console.data4.net^
 ||console.deno.com/_fresh/js/*/Posthog.js
 ||console.rottne.com^
@@ -442381,6 +442389,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||d28082025.entrelogik.com.br^
 ||d2badvwg0mti9p.cloudfront.net/script.js
 ||d2c-lp.mobilefirst.digital^
+||d2c.aws.amazon.com^
 ||d2c.dr-wack.com^
 ||d2c.ne.jp^$3p
 ||d2c.ne.jp^$third-party
@@ -459085,6 +459094,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||friends.hyll.com^
 ||friends2follow.com/f2fi.php^
 ||frihcl.jothencosmetics.com^
+||friskyfever.com^
 ||fritq.thatasset.com^
 ||friwft.vox.pl^
 ||frkdu.minibardelivery.com^
@@ -459286,6 +459296,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fullcircleinsights.com^$third-party
 ||fullerton-app.hotdoc.com.au^
 ||fulllab.com.br^$third-party
+||fullpeek.com^
 ||fullrestore.net^
 ||fullscreen.nz/v1/tracking/$domain=threenow.co.nz
 ||fullstory.com/s/fs.js^
@@ -459308,9 +459319,11 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||functionalfeather.com^
 ||functions.raabkarcher.de^
 ||fund.eloqua.org^
+||fundguidebook.com^
 ||fundingchoicesmessages.google.com/i/$script,domain=globo.com,important
 ||fundraising.centuryresources.com^
 ||fundraising.vogelschutz-komitee.de^
+||fundsrevealed.com^
 ||funil.webjasper.com.br^
 ||funkpit.com^
 ||funnel.olivegroveoundle.co.uk^
@@ -459323,6 +459336,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||funnelytics.io^$third-party
 ||funny.grupomontalvao.com.br^
 ||funny.shopvalley.fr^
+||funnyhobby.com^
 ||funoverbored.com^
 ||funoverflow.com^
 ||funsdata.com^
@@ -487709,6 +487723,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||log.seekda.com^
 ||log.shortbread.analytics.console.aws.a2z.com^
 ||log.shortbread.aws.dev^
+||log.shortbread.console.api.aws^
 ||log.shufoo.net^
 ||log.sina.cn^
 ||log.smartclearpro.com^
@@ -489452,6 +489467,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||manoramaonline.com/acd/api/*/authorize/json?brand=*&ev_sid=
 ||manrm.greencompassglobal.com^
 ||manscaped.com/rud-dataplane/
+||mansempire.com^
 ||manua.ls/gtag
 ||manufacturing.autodeskcommunications.com^
 ||manus-analytics.com^
@@ -499781,6 +499797,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||monitoring.medizinbedarf.eu^
 ||monitoring.paw-wow.de^
 ||monitoring.rottne.com^
+||monitoring.senpai.house^
 ||monitoring.youronlinechoices.com^
 ||monitus.net^$3p
 ||monitus.net^$third-party
@@ -502054,6 +502071,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nextdoor.*/ajax/ping_ndas/
 ||nextdoor.com/events/
 ||nextech.sk/site/visitStore/
+||nextfemale.com^
 ||nextjscms-sgtm-staging.1800gotjunk.com^
 ||nextjscms-sgtm.1800gotjunk.com^
 ||nextsmarty.com^
@@ -505497,6 +505515,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pa.alyverx.com^
 ||pa.belantis.de^
 ||pa.bellewaerde.be^
+||pa.cdn.uis.awsstatic.com^
 ||pa.centrefrance.com.cdn.cloudflare.net^
 ||pa.centrefrance.com^
 ||pa.cfelicio.com^
@@ -505836,6 +505855,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pangrg.debeugelknaller.nl^
 ||panickypancake.com^
 ||panjabis.panjabihat.com^
+||panorama.console.api.aws/panoramaroute|
 ||panorama.wixapps.net^
 ||panoramicplane.com^
 ||panther.codyhatfield.me^
@@ -507473,6 +507493,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pix.telekom-dienste.de^
 ||pix.telekom.com^
 ||pix.telekom.de^
+||pix11.com/CvbtpUrj/init.js
 ||pix2.services.tvn.pl^
 ||pixad.com.tr^$3p
 ||pixad.com.tr^$third-party
@@ -508578,6 +508599,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||posgrados-unisabana-edu-co-1207474081.p04.elqsandbox.com^
 ||posgrados.unisabana.edu.co^
 ||poshmark.com/trck/
+||poshtubs.com^
 ||positional-bucket.com^
 ||positional.ai^
 ||positiva.limpacrm.com.br^
@@ -513211,6 +513233,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rota.joaoescalante.com.br^
 ||roterfaden.naehmaschinen.com^
 ||roterfaden.naehwelt-flach.de^
+||rotproof.com^
 ||rottenray.com^
 ||rotunda.ncsl.org^
 ||rou.video/js/yd.js
@@ -525852,6 +525875,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||shoptimally.com^$third-party
 ||short.afgruppen.no^
 ||short.isdev.info^
+||shortbread.analytics.console.aws.a2z.com^
 ||shortener.np6.com^
 ||shorthand.com/analytics/
 ||shovon.zelonii.com^
@@ -525867,6 +525891,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||show.tissueworld.com^
 ||showcase.inhaabit.com^
 ||showheroes.com^$third-party
+||showntour.com^
 ||shows.anticipate-event.com^
 ||shows.anticipate-london.com^
 ||showsteel.com^
@@ -531958,6 +531983,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sn.www.flooringtoolsonline.co.uk^
 ||sn.www.tejalchopra.com^
 ||snack.foodboom.ua^
+||snackmittens.com^
 ||snacksalive.com^
 ||snacktoken.com^
 ||snakenecklace.com^
@@ -553850,6 +553876,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||summer.meblemakarowski.pl^
 ||summerhamster.com^
 ||summerobject.com^
+||summerroofer.com^
 ||summit.edm.globalsources.com^
 ||summit.ubm-licensing.com^
 ||sumo.com/api/event/
@@ -559735,6 +559762,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tools.ricoh.ie^
 ||tools.ricoh.no^
 ||tools.rottne.com^
+||tools.shortbread.analytics.console.aws.a2z.com^
+||tools.shortbread.panorama.console.api.aws^
 ||tools.velpa.pl^
 ||toonboom.actonservice.com^
 ||toonboomanimation.actonservice.com^
@@ -568362,7 +568391,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||umami-statistik-seven.vercel.app^
 ||umami-theta-three-24.vercel.app^
 ||umami-wispy-dream-8048.fly.dev^
-||umami.$domain=~umami.is|~umami.recipes
+||umami.$domain=~umami.is|~umami.recipes|~umami.software
 ||umami.*/script.js|$script
 ||umami.6gcloud.net^
 ||umami.aaxe.net^
@@ -571269,6 +571298,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||voicepins.com^
 ||voicewinds.com^
 ||void.nicopr.fr/rec$method=POST
+||voidcolor.com^
 ||voidemail.org/js/track.js
 ||voidgoo.com^
 ||voiply.actonservice.com^
