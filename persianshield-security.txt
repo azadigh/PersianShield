@@ -4,10 +4,10 @@
 ! NO adult content..
 ! Homepage: https://github.com/azadigh/PersianShield
 ! Coded by: github.com/azadigh and t.me/azadi_tg
-! Version: 2026.12.26
-! Last modified: 2026-12-26 04:51:38 UTC
+! Version: 2026.12.27
+! Last modified: 2026-12-27 04:39:44 UTC
 ! Expires: 1 days (update frequency)
-! Total rules: 74,862
+! Total rules: 75,129
 ! File size: 1.7 MB
 ! License: MIT
 !
@@ -61,7 +61,6 @@
 ##body[data-m][style] > footer ~ #plcontent > #plgate
 ##div.card > div#cbRow.checkbox-row[onclick="startVerify()"]
 ##div.grid[aria-hidden="true"]:not([id]):not([style]) + main:not([class]):not([id]):not([style]) ~ div[style="position: fixed; inset: 0px; z-index: 2147483647;"]:not([class]):not([id])
-##div[style="text-align:center;"]:has(> a[href="#"][onclick^="var t=document.getElementById('installCode');"], > a[href="#"][onclick^="var t=document.getElementById('crackCode');"])
 ##html > #__cf_challenge_host__
 ##html > #bw-cf-root
 ##html > #bw-rc-host
@@ -145,6 +144,7 @@ $xmlhttprequest,domain=auroravid.to|dekoder.ws|powvideo.cc|powvideo.net|sorteosr
 .click/track/*?title=*&key=$doc,to=click
 .co.in/01/?cid=$doc
 .co.in/a0x1/?cid=$doc
+.co.in/redirect/?lpname=$doc
 .co/?mlk=$doc
 .com/?news&s|$popup
 .com/af?o=$doc
@@ -426,8 +426,8 @@ $xmlhttprequest,domain=auroravid.to|dekoder.ws|powvideo.cc|powvideo.net|sorteosr
 /^https?:\/\/[a-z]{7,}\.com\/go\/[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}\b/$doc,match-case,to=com
 /^https?:\/\/[a-z]{7}\.[a-z]{8,11}\.com\/products\/(?:[0-9a-z]+-)*(?:%[%0-9A-F]{8,}-)+(?:[0-9a-z]+-)*(?:[%0-9A-F]{8,}-)*[-%0-9A-Fa-z]+\/?$/$doc,match-case,ipaddress=/^23\.2\d{2}\.\d{2}\.\d{2}$/
 /^https?:\/\/amazo[a-z]{2}\d\.com\//$doc,to=com|~amazon.com
-/^https?:\/\/cdn\.discordapp\.com\/[^?]*\.(?:jar|mrpack|litemod|mcpack|mcaddon)(?:\?|$)/$document
-/^https?:\/\/cdn\.discordapp\.com\/[^?]*\/(?:[A-Z][a-z]+SMP.zip|[A-Za-z_]+Mod.zip)(?:\?|$)/$document,match-case
+/^https?:\/\/cdn\.discordapp\.com\/[^?]*\.(?:jar|mrpack|litemod)(?:\?|$)/$document,reason="Minecraft mods sent over Discord may contain malware"
+/^https?:\/\/cdn\.discordapp\.com\/[^?]*\/(?:[A-Z][a-z]+SMP.zip|[A-Za-z_]+Mod.zip)(?:\?|$)/$document,match-case,reason="Minecraft mods sent over Discord may contain malware"
 /^https?:\/\/dienmayxanh[-a-z0-9]+\.com\//$doc,to=com|~dienmayxanh.com
 /^https?:\/\/gitcoin-[a-z]+\.com\//$all,reason="Blatant scammers who are not related to GitHub or Gitcoin whatsoever."
 /^https?:\/\/gov[-.][-a-z0-9][-a-z0-9]+\.[a-z]+\//$doc,to=bid|cc|cfd|cyou|icu|live|online|shop|top|vip|win|world|xin
@@ -2121,6 +2121,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||34twscl0hl.com^
 ||34vyxxb3rnnxnwq2x.rest^
 ||34w1xmik.xyz^
+||34ys.com^
 ||35.194.26.233^$third-party
 ||35.239.57.233^$third-party
 ||354xxcdt1.com^
@@ -2453,6 +2454,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||4e5902f95e.com^
 ||4ef55c331f.6dca8ddc4d.com^
 ||4ef8c1bbed.223001ca2c.com^
+||4ejx0m68ka.com^
 ||4eyn3s9wj.com^
 ||4f1z98lfk.com^
 ||4f2sm1y1ss.com^
@@ -3006,6 +3008,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||6mfdtibxf1.com^
 ||6mrhrbfqw9.com^
 ||6mujth3wgx.com^
+||6mwc5wtep.com^
 ||6n2443d64.com^
 ||6n528aywi9.com^
 ||6n5uxtcq1l2ncvr19w44iwhnitu525.cfd^
@@ -3563,6 +3566,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||95g9qp282fj9bxrp.cfd^
 ||95inghll2tezwwb74u6eu5ehcv6qk4.cyou^
 ||95ktftpt6.com^
+||95m7senopw.com^
 ||95ppq87g.de^
 ||95t4kjw78ucxqkcf.vlnpcjrfh51nbcqyk8v.cyou^
 ||95tfxmtiijq5hh97ubrkbo4t7.cfd^
@@ -3737,6 +3741,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||9xmqne726ur9fp5eqcb52.cfd^
 ||9xob25oszs.com^
 ||9xxne23lm.com^
+||9xya5lr3o.com^
 ||9yspkomgq.com^
 ||9z6p1shhsh.top^
 ||a-ads.com^
@@ -4087,6 +4092,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||aakbsrffmrrae.site^
 ||aakvewesiefbx.website^
 ||aalbgrdodi.com^
+||aalhykiewihuy.website^
 ||aaljgufqhdgwg.space^
 ||aalpyojlgmvbu.space^
 ||aalslorien.click^
@@ -4633,6 +4639,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||acwpzzpptupkf.online^
 ||acwyersovfsaj.site^
 ||acxcfztcvheoa.space^
+||acyquwpcnehed.site^
 ||acyrbscgr.com^
 ||acyxssqjdvfaj.space^
 ||aczhuwlna.com^
@@ -4841,6 +4848,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ad.musicmatch.com^
 ||ad.nachtagenten.de^
 ||ad.napilapcsoport.hu^
+||ad.nbxskeji.com^
 ||ad.net-c.com^
 ||ad.net-tool.jp^
 ||ad.netmedia.hu^
@@ -5280,6 +5288,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||aditsafeweb.com^
 ||aditserve.com^$all
 ||aditude.prebid-server.com^
+||adiwstxtxgvci.space^
 ||adiy42o0w.com^
 ||adizio.com^
 ||adjacenthairshag.com^
@@ -7103,6 +7112,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ahiwvmjktstlw.site^
 ||ahizzxdpeqmkt.space^
 ||ahkkaqduccac.de^
+||ahkkcjymzerki.online^
 ||ahllyqzgtyuln.space^
 ||ahlothpsubmvk.website^
 ||ahmjsgdscgzkp.online^
@@ -9608,6 +9618,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||anvwwcwtnasco.website^
 ||anwaoomjbxmdy.site^
 ||anwap.ru^
+||anwdculyglkds.website^
 ||anwdrumi.in^
 ||anwgmaonmzz.com^
 ||anwhzewejtcje.space^
@@ -9867,6 +9878,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||apiyd.my91app.com^
 ||apizqaczw.com^
 ||apkomwofwbbjt.space^
+||apkxkrkoqtsmt.website^
 ||apkyeimuizlax.space^
 ||apl.headlines.pw^
 ||apl73.xyz^
@@ -10134,6 +10146,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||aqlphayjxwevf.site^
 ||aqlwabon.in^
 ||aqml.org^
+||aqmoxlhbkdvva.space^
 ||aqnhivja.in^
 ||aqnmnirqrlzye.site^
 ||aqoifpujbbptd.space^
@@ -10474,6 +10487,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||asrvohouoavdj.site^
 ||asrxwyud2.com^
 ||assassinationapprenticeedible.com^
+||assavrcu.de^
 ||asscfpprqsurr.online^
 ||assealsulfion.com^
 ||assembleservers.com^
@@ -10703,6 +10717,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||atwkcgcygfmoo.website^
 ||atwola.com^
 ||atwpnsdqxrmfx.site^
+||atxiemybpdnuu.online^
 ||aty.sohu.com^
 ||atyvapfwastoa.space^
 ||atznwgwkbswnj.site^
@@ -10998,6 +11013,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||awqmgvpbarmhyw.com^
 ||awrahstum.in^
 ||awrfds3.pornpapa.com^
+||awrogmtmjjewe.website^
 ||awrsfadi.in^
 ||awrwwedcoeeyq.site^
 ||awryau.com^
@@ -11142,6 +11158,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||azfront.com^
 ||azhhrdxzehqez.site^
 ||azhobfzcwtxvj.website^
+||azigihome.casa^
 ||aziqhpijhudvv.online^
 ||azjaetdikwysg.online^
 ||azjmp.com^
@@ -11162,6 +11179,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||azqlpqdqftmdyc.com^
 ||azqzdzdczrcxn.space^
 ||azrixczegnjfj.site^
+||azrlxogjufguy.website^
 ||azrmpjyh.com^
 ||azrzuqoaghfn.com^
 ||azsiacentrum.hu^
@@ -11615,6 +11633,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||barcelona-backlinks.es^
 ||bardatm.ru^
 ||bardinghuggery.com^
+||bardishnervosa.rest^
 ||barelydonkeysteed.com^
 ||bargingjabber.com^
 ||barian-therd.com^$doc
@@ -11660,6 +11679,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||bat.bing.com^
 ||bat.bing.net^
 ||bat.heelix.be^
+||batajfkuzos.in^
 ||batcrack.icu^
 ||batebalmy.com^
 ||bateshotline.com^
@@ -12101,6 +12121,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||bemobtrk.com^
 ||bemocksmunched.com^
 ||bemottoincord.com^
+||bempaawspjvhm.website^
 ||ben.crxmouse.com^
 ||benaughty.com^$all
 ||benbbs.net^$doc
@@ -12114,6 +12135,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||beneficial-shape.com^
 ||beneficialpassion.com^
 ||benefitanna.com^
+||benefitbonier.cfd^
 ||beneluxcrappy.cyou^
 ||benevolencecompromisefaint.com^
 ||beniluuxen.com^
@@ -12965,7 +12987,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||bmchkcsfvwqktx.com^
 ||bmcm.pw^
 ||bmcmdyktcgtdy.site^
-||bmdeit4.site^
 ||bmdjhhvpdyydf.online^
 ||bmdlexeunvdbt.site^
 ||bmefkyuauinps.space^
@@ -13773,6 +13794,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||btigqcwhcefhq.site^
 ||btioqcomkck.in^
 ||btjcjbqpmjzhk.website^
+||btjqclzkvudyr.space^
 ||btkkzsdpmpmxi.online^
 ||btkpfrvcrfbvx.site^
 ||btlgp4vze.com^
@@ -13908,6 +13930,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||bulrev.com^
 ||bulrushwaltzes.click^
 ||bultroosted.rest^
+||bumddlkhcffbv.online^
 ||bumeliapeneid.rest^
 ||bummestsplodgy.rest^
 ||bumpingcarfax.com^
@@ -14131,6 +14154,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||bxfgfcmeltucf.site^
 ||bxflacvuc.com^
 ||bxfvaugytecwq.online^
+||bxgrzmmmbuktt.online^
 ||bxgxdcdnvons.com^
 ||bxhnfmijbikzg.space^
 ||bxhnjzyusvery.website^
@@ -14267,6 +14291,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||c.bidtoolads.com^
 ||c.bigmir.net^
 ||c.bubutv.top^
+||c.gdt.qq.com^
 ||c.gj.qq.com^
 ||c.gzupload.com^
 ||c.ipaddress.com^
@@ -14331,6 +14356,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||c2shb.pubgw.yahoo.com^
 ||c2vodqlmy.com^
 ||c2y82fkyv.com^
+||c3.gdt.qq.com^
 ||c3.wildwolf.name^
 ||c301160048.cc3ba5085a.com^
 ||c317acaa11.28dafd89fb.com^
@@ -14594,6 +14620,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||cant3am.com^
 ||canulatusker.qpon^
 ||canvas-cdn.gdt.qq.com^
+||canvassbinder.rest^
 ||canyonconsultation.com^
 ||caoitdzcp.com^
 ||caoled.com^
@@ -14850,6 +14877,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||cbsooaywxukwm.space^
 ||cbstctshoywvv.space^
 ||cbsxfgczalhiv.space^
+||cbtzmwxhhbikw.online^
 ||cbuopbissyyab.site^
 ||cbvbujjk.xyz^
 ||cbvngyngaulfa.space^
@@ -14986,7 +15014,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||cdn-t.b5c1d2e8c9982e3b965a27ac72ru7284cc.com^
 ||cdn.007moms.com^
 ||cdn.1vag.com^
-||cdn.34ys.com^
 ||cdn.710k.com^$all
 ||cdn.90mm1.com^
 ||cdn.99gt1.com^
@@ -15094,7 +15121,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||cdn.tcwrf.com^
 ||cdn.testdomain12345xyz.com^
 ||cdn.thedailyhorn.com^
-||cdn.thkkr.com^
 ||cdn.throatbulge.com^
 ||cdn.tia-tanaka.blog^
 ||cdn.tolff.com^
@@ -15221,6 +15247,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||cedexis-radar.net^
 ||cee1.iteye.com^
 ||ceefcuswei.com^
+||cefhprmmixbif.online^
 ||cegeliwsfihdv.com^
 ||cegibxgxdkfuc.site^
 ||cegnhoqdhvjou.space^
@@ -15337,6 +15364,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||cf7xvu3z6z.com^
 ||cfa-js.cafe24.com^
 ||cfakrdncrvooc.space^
+||cfasmpophts.com^
 ||cfbgxtwssfqah.online^
 ||cfbrjqkeoklrm.space^
 ||cfbyqcbreqgiu.online^
@@ -15658,6 +15686,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||chsirkllwbxbn.online^
 ||chsrkred.com^
 ||chstqexkitsce.com^
+||chsuwimcgsyvl.site^
 ||chtintr.com^
 ||chtntr.com^
 ||chtwyiucdvurb.online^
@@ -15830,6 +15859,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ckraeblqhqleo.website^
 ||ckrcbzh7mo5t1m14n9m5qlqt7fte.cyou^
 ||ckrf1.com^
+||ckrfxwucspbwz.space^
 ||ckrmneylwxfbb.site^
 ||ckrnvbzzyjihe.site^
 ||ckrosvsppslck.site^
@@ -16031,7 +16061,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||click.preclkmn.com^
 ||click.preclksize.com^
 ||click.rankcldirect.com^
-||click.scour.com^
 ||click.udimg.com^
 ||click.uol.com.br^
 ||click.vieon.vn^
@@ -16384,6 +16413,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||cnaqflcgqohiw.site^
 ||cnb.cnews.ru^
 ||cncfrvamgekxm.space^
+||cncnifgxmcxao.online^
 ||cndhzrfxylfkj.site^
 ||cndkpvokgivtq.website^
 ||cnejpkmvsjvft.com^
@@ -17089,6 +17119,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||coosynci.com^
 ||coothcapling.cyou^
 ||cootlogix.com^
+||cooytnllfsvdu.space^
 ||copacet.com^
 ||copartysheeted.cyou^
 ||copilot-telemetry.githubusercontent.com^
@@ -17320,6 +17351,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||coziesmaltman.com^
 ||coziljdwxincr.site^
 ||cozknoyqklnjd.online^
+||cozygelato.com^
 ||cp.filext.com^
 ||cp.pushwoosh.com^
 ||cp.qbaobei.com^
@@ -17405,6 +17437,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||cpufan.club^$third-party
 ||cpufcccvnbyvo.website^
 ||cpuim.com^
+||cpunwapfol.de^
 ||cpuzspopetlsg.space^
 ||cpv.popxml.com^
 ||cpveemvmyuhwf.site^
@@ -18098,6 +18131,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||cwlrlyxjmctws.online^
 ||cwmkhxxobubqy.site^
 ||cwnqfrehigqdb.online^
+||cwpkqvqgjp.click^
 ||cwpnsfapies.com^
 ||cwqtqpxudxicq.space^
 ||cwrlsjkvjdgff.site^
@@ -18133,6 +18167,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||cxlog.shinhansec.com^
 ||cxmcgbaqjggai.online^
 ||cxmdqtzlcsdh.com^
+||cxmjlsgadlhop.site^
 ||cxmolk.com^
 ||cxmonbsehjanc.space^
 ||cxnp-protect.pro^
@@ -18215,6 +18250,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||czabtzbcciqyn.space^
 ||czapqaaydakss.online^
 ||czapwobjmqucl.online^
+||czarlpxbvvmge.site^
 ||czatal.com^
 ||czb1wgqx79lef2c.rest^
 ||czbzqmwgvasbn.online^
@@ -18372,6 +18408,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||d140sbu1b1m3h0.cloudfront.net^
 ||d141wsrw9m4as6.cloudfront.net^
 ||d142i1hxvwe38g.cloudfront.net^
+||d142xaskhyz56v.cloudfront.net^
 ||d145ghnzqbsasr.cloudfront.net^
 ||d147t1kg3swfdd.cloudfront.net^
 ||d14821r0t3377v.cloudfront.net^
@@ -19430,6 +19467,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||d3qxd84135kurx.cloudfront.net^
 ||d3qygewatvuv28.cloudfront.net^
 ||d3qyjzkrkuj7me.cloudfront.net^
+||d3qz54uw3vi4mp.cloudfront.net^
 ||d3r0u2xnhlwr0a.cloudfront.net^
 ||d3r7h55ola878c.cloudfront.net^
 ||d3rb9wasp2y8gw.cloudfront.net^
@@ -19659,6 +19697,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||dagong.org^
 ||dah0wv79ikn14.cloudfront.net^
 ||dahaolong.top^
+||dahctnfnwqisp.online^
 ||dahdlogapdych.site^
 ||dahhegnmbrdgv.site^
 ||dahhxakbmffeq.site^
@@ -19690,6 +19729,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||daleriki.com^
 ||dallavel.com^
 ||daloqvkiw.in^
+||dalrltdnc6.com^
 ||dalrmayksroqa.online^
 ||damageddistance.com^
 ||damagedplough.com^
@@ -20167,7 +20207,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||deabbmojtqnub.online^
 ||deabrrtkyiibk.site^
 ||dead-put.com^
-||dead.azigihome.casa^
 ||deadelegantannotation.com^
 ||deadlinescreechvisit.com^
 ||deadlyfeasible.com^
@@ -21203,11 +21242,13 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||dlsybe78o0.com^
 ||dltawrvjtzizg.site^
 ||dlthst9q2beh8.cloudfront.net^
+||dltohcxqymleq.space^
 ||dltqxz76sim1s.cloudfront.net^
 ||dltvkwr7nbdlj.cloudfront.net^
 ||dlvakopvbuiwi.website^
 ||dlvds9i67c60j.cloudfront.net^
 ||dlvqttjsamdol.online^
+||dlvrbewxwyrjh.site^
 ||dlvtovzizpsie.online^
 ||dlwmkldaebzds.website^
 ||dlworker.top^$all
@@ -21237,6 +21278,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||dm7gsepi27zsx.cloudfront.net^
 ||dm7ii62qkhy9z.cloudfront.net^
 ||dmads.dailymotion.com^
+||dmaprpdplyfgw.site^
 ||dmbfiumbqqimg.space^
 ||dmbset.sandiegostage.cl^
 ||dmc1acwvwny3.cloudfront.net^
@@ -21614,6 +21656,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||dpmnzkkkpgxzv.space^
 ||dpmoemsgcxqkz.space^
 ||dpmsrv.com^
+||dpmudeuxyuurn.site^
 ||dpnfbrdgvurtl.space^
 ||dpokcoilmfmje.website^
 ||dppaivsn6f9dy.cloudfront.net^
@@ -21660,6 +21703,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||dqourjlvhmduo.space^
 ||dqpevjczjdpii.online^
 ||dqqmtsbtousfj.site^
+||dqtvywvgksxfl.website^
 ||dqusiseemfefw.online^
 ||dqv45r33u0ltv.cloudfront.net^
 ||dqxwljlck.com^
@@ -22471,6 +22515,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||dygtrbrfakhei.online^
 ||dygudhixkfwew.online^
 ||dyh1wzegu1j6z.cloudfront.net^
+||dyhotyivpqthf.space^
 ||dyiket.com^$doc
 ||dyimtqeyetofl.site^
 ||dyingsixth.com^
@@ -23284,6 +23329,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||egret.hairproject.ch^
 ||egrgvabmhxgqh.site^
 ||egrweb-whatsapp.com^$doc
+||egtzkimwztutd.space^
 ||egtzswjubrtks.site^
 ||eguegbovignqw.site^
 ||eguswp0mj.com^
@@ -23434,6 +23480,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ekhsvsp.com^
 ||ekibaxrmvurda.online^
 ||ekiisawyaretz.online^
+||ekisizwjcyuip.site^
 ||ekivqiqnzv.com^
 ||eklzt1bvv.com^
 ||ekmas.com^
@@ -23714,6 +23761,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||enbfjiwrdsdzb.site^
 ||enbpnlaiatvav.space^
 ||enbres.xyz^
+||enbvqdvhquptd.website^
 ||enc-90128738.b-cdn.net^
 ||encasehighlight.com^
 ||enccdiqprxj.com^
@@ -24347,6 +24395,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||evaluationgrievedaudacity.com^
 ||evanescentedge.com^
 ||evasiuywadnox.space^
+||evcicfdxqjncw.online^
 ||evcvjikcfwqesx.com^
 ||eveabberantprovide.com^
 ||evendeprivation.com^
@@ -24598,6 +24647,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||eweszlrjysczx.site^
 ||ewetrotreset.com^
 ||ewfashuomphim.website^
+||ewfhpdrzunywr.space^
 ||ewftroiauuftd.site^
 ||ewfyuviawtnqv.website^
 ||ewgnolruloumk.site^
@@ -24612,6 +24662,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ewlquufmakbne.website^
 ||ewnazaihhswcb.site^
 ||ewocfzopcctsw.online^
+||ewodcyyvsjndl.website^
 ||ewosbbumveduj.space^
 ||ewoteswwcsswv.website^
 ||ewounddebi.com^
@@ -24655,6 +24706,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||excavatedefeatedshudder.com^
 ||excavatenearbywand.com^
 ||exccexgnvyyci.space^
+||exceedbronzetooth.com^
 ||exceedinglyrefreshing.com^
 ||exceklcmicrosftprotection.pages.dev^$all
 ||excellentankle.com^
@@ -24855,6 +24907,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||eyewonder.com^
 ||eyewondermedia.com^
 ||eyfeknffvosjl.space^
+||eyhgyzkzjycly.site^
 ||eyhmhohuflljt.website^
 ||eyhnhgqrdqlrf.space^
 ||eyjlpaoozqwzj.space^
@@ -25205,6 +25258,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||farlquire.qpon^
 ||farm-cn.plista.com^
 ||farol.rogerle.com^
+||faroukwhute.cfd^
 ||farriercategoryidentifier.com^
 ||fartit.com^
 ||fasder12.ru^
@@ -25254,6 +25308,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||fawb62hh9.com^
 ||fawgsjeeidnjp.space^
 ||fawl4vx.com^$doc
+||faxbjitxubmro.space^
 ||faxopdow.in^
 ||fayingperine.rest^
 ||fayvoyxkeeglf.website^
@@ -25490,6 +25545,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ferret.jesper.hk^
 ||ferret.linksoftwarellc.com^
 ||ferrisoisin.com^
+||ferruleexample.click^
 ||fertilehybridsstep.com^
 ||fertilisedconductiveplank.com^
 ||fertilitywailceramic.com^
@@ -25548,6 +25604,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ffdagjkfnjmil.site^
 ||ffdlzdsluvwjn.online^
 ||ffedxcvoplxjd.website^
+||ffektvzrqfpcy.online^
 ||fffcb81bb4.com^
 ||ffhuaiwestbtl.site^
 ||ffiahobjyrbzoc.com^
@@ -25696,6 +25753,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||fido.xhamster.com^
 ||fidslkezbxudw.site^
 ||fieldtest.cc^
+||fiemfxmsrwdfa.website^
 ||fiendchewing.com^
 ||fifa2026.mom^
 ||fifubhqxlrokg.online^
@@ -25770,7 +25828,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||filter-eu.edgexml.com^
 ||filter-eu.felixads.com^
 ||filter-eu.frequency33media.com^
-||filter-eu.high-on-ads.com^
 ||filter-eu.kraftads.com^
 ||filter-eu.kraftiworks.com^
 ||filter-eu.liftmyads.com^
@@ -25822,7 +25879,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||filter.edgexml.com^
 ||filter.felixads.com^
 ||filter.frequency33media.com^
-||filter.high-on-ads.com^
 ||filter.kerntix.com^
 ||filter.kraftads.com^
 ||filter.kraftiworks.com^
@@ -25926,6 +25982,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||fiqnnneyfiwxw.online^
 ||fiqolvmbw4y5ve7itmp4gz7qmf.cyou^
 ||fiqpkrqfrnpxn.space^
+||fiqpvxslynplt.site^
 ||fireanalytics.firestream.to^
 ||firebaseapp.com/Autentimine^$doc
 ||firefly.jamesbrowne.me^
@@ -25994,6 +26051,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||fizzyacerbitymellow.com^
 ||fjcgyzakpsskx.space^
 ||fjdlzdovopezp.site^
+||fjeazcepfgvgl.website^
 ||fjfxeuiqwjhfo.website^
 ||fjhqfcgfahfhw.site^
 ||fjikgr.dennmart.com^
@@ -26332,6 +26390,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||fod-cm-ad-v.webcdn.stream.ne.jp^
 ||foebkbamdomol.space^
 ||foehnscopens.cyou^
+||foembsgkefkrr.website^
 ||foeowuevgzenq.online^
 ||foetail.com^
 ||fofauctddfpfo.website^
@@ -26600,6 +26659,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||fqnmegffvlejy.online^
 ||fqnvwpmh.com^
 ||fqnyhgtgfenpf.site^
+||fqohkxfgntz.com^
 ||fqoncscqpnypa.online^
 ||fqqwubotkwynt.site^
 ||fqrbsgwelcypat.com^
@@ -26844,6 +26904,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||fswvjpuppunku.space^
 ||fsx.i-run.fr^
 ||fsxpdfugtwrzde.com^
+||fsyylmqvvwchi.website^
 ||fszelmalzhjn.com^
 ||ft-flower.com^$doc
 ||ft114i56v.com^
@@ -27053,6 +27114,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||fvjjhpxpeaflj.space^
 ||fvk6k2jrdu.com^
 ||fvluyczy4t2mtloqblry.cyou^
+||fvlwghuajsasi.space^
 ||fvokbeycpexlp.online^
 ||fvormhbpnzswo.space^
 ||fvpcmlmpoyldc.space^
@@ -27502,6 +27564,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||gauvaiho.net^
 ||gavnuifk.xyz^
 ||gavvbpldinaht.space^
+||gawcqjycltumz.space^
 ||gaxkyokrghyts.online^
 ||gaxyssprvcejy.site^
 ||gaxzzsjvrwidx.space^
@@ -27673,6 +27736,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||gelopro.com^
 ||gelor.xyz^
 ||geloxptsfekia.website^
+||gelslzpotmida.site^
 ||gelvvcdvxbaan.space^
 ||gem-log.sloegem.com^
 ||gemanwnnxezww.website^
@@ -28152,6 +28216,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||gjqwntsxfydcc.online^
 ||gjryxedtnvuwg.online^
 ||gjt6z9wga.com^
+||gjtbaoifpctmb.space^
 ||gjtech.net^$doc
 ||gjtrack.uc.cn^
 ||gjtrack.ucweb.com^
@@ -28246,6 +28311,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||glecjwgrihxui.site^
 ||gleefulsolvingsaxophone.com^
 ||gleetresis.com^
+||gleetsaroid.cyou^
 ||gleipevjyhdrm.space^
 ||glemgbitoplzd.space^
 ||glenypsyha.com^
@@ -28380,6 +28446,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||gmkwefibocegb.online^
 ||gml-grp.com^
 ||gmlxsukuxhlku.site^
+||gmmjxnnlxbaol.space^
 ||gmmofapfvshys.space^
 ||gmn.gloo.com^
 ||gmngiieibpsqf.online^
@@ -28561,6 +28628,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||gobxfaawoqyos.online^
 ||gobxihrdqncew.website^
 ||gocheck.pages.dev^$all
+||gocjprkmjzswy.site^
 ||gocmmwiotoiwp.online^
 ||godatafeed.com^
 ||goddedkrater.com^
@@ -28594,6 +28662,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||gokinjolove.jp^$all
 ||gokinjolove.net^$all
 ||gokinjoscreen.com^$doc
+||gokvqhawyhskg.space^
 ||gold-line.online^$doc
 ||gold.szonline.net^
 ||gold2762.com^
@@ -28754,6 +28823,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||gowusjekathbo.website^
 ||gowwtsfqlwyfxn.com^
 ||goxsvozfwjktk.space^
+||goyjjnlhfydpn.online^
 ||goznsiriuwirz.space^
 ||gp.cumvids.one^
 ||gp.dejanews.com^
@@ -29063,6 +29133,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||gsgmbalessijt.site^
 ||gsgtapaplvfhr.site^
 ||gshcsoaowxcbz.space^
+||gshjogrjtyhxi.website^
 ||gsiixznhxxqwg.online^
 ||gsitojxupxpnv.website^
 ||gsitrix.com^
@@ -29088,6 +29159,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||gsspcln.jp^
 ||gsukdyxxdigej.site^
 ||gsumjooasiufl.site^
+||gsuqybjwwneny.space^
 ||gsurl.in^
 ||gsurl.me^
 ||gsvbwukptiawx.online^
@@ -29637,6 +29709,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||halloosreacher.com^
 ||hallucinatecognizance.com^
 ||halogennetwork.com^
+||halokpgfdwjnb.website^
 ||halt789-enraged1.com^$doc
 ||halvedsheds.click^
 ||halvepollen.com^
@@ -29953,6 +30026,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||hdvmyo.com^
 ||hdwolnsltku.com^
 ||hdwrpxwree.com^
+||hdxczgidobero.space^
 ||hdzegfjk.com^
 ||hdztargtptjik.online^
 ||he4j6lz6d.com^
@@ -30235,6 +30309,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||hhghxxsaabbnc.space^
 ||hhgkfrhlt.com^
 ||hhgneajrszhjj.online^
+||hhgwshvigafiy.site^
 ||hhh.u3se3jg3gae.com^$doc
 ||hhhnkdulwqzwd.site^
 ||hhhrrcaljmtcw.website^
@@ -30266,6 +30341,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||hhtzqdpufbpnl.online^
 ||hhuaxquqbnpwd.online^
 ||hhuobnajd.com^
+||hhv2yvch1v.com^
 ||hhwbmgefjmhhf.site^
 ||hhxmkztlwrnui.site^
 ||hhxwtohhre.com^
@@ -30305,6 +30381,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||hifiasm.com^$doc
 ||high-incomes.com^$doc
 ||high-loveit.com^$doc
+||high-on-ads.com^
 ||highconvertingformats.com^
 ||highcpmcreativeformat.com^
 ||highcpmgate.com^
@@ -30459,6 +30536,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||hjlra23r7r.com^
 ||hjmbkrodjkiuf.space^
 ||hjmpvceg2kzfmwp5o.cyou^
+||hjqdmkvnjxqco.site^
 ||hjr-wq.com^$doc
 ||hjstvtllzyzrn.website^
 ||hjsxrangddsmi.site^
@@ -30519,6 +30597,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||hlaukhywawaqi.site^
 ||hlbitfukldzbrk.com^
 ||hlbmyjktquias.space^
+||hlbnozxvwmnqi.website^
 ||hldkhuflnbahs.space^
 ||hldvxmevufwlf.online^
 ||hldziakitxudy.site^
@@ -30875,6 +30954,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||hp.taboola.com^
 ||hpacdn.pornpics.com^
 ||hpacdn.pornpics.de^
+||hpanvpvndylqx.site^
 ||hpaomcbfszjs.com^
 ||hpapmsbhbdlit.site^
 ||hpast.pornpics.com^
@@ -31028,6 +31108,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||hssxzydhpzhzg.space^
 ||hstagsmhbdvtk.site^
 ||hstvlfnnrjgll.space^
+||hstxei.click^
 ||hstxodhtqfyko.site^
 ||hsvpxtzcinvgi.online^
 ||hsvqdflwzputv.website^
@@ -31605,6 +31686,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ibrhkpnhwzvbv.online^
 ||ibryte.com^
 ||ibsbjipbonaxj.site^
+||ibstshhenwpgr.online^
 ||ibsynskkqwjve.website^
 ||ibtoqfvttxkva.online^
 ||ibutkbannljgd.site^
@@ -31622,6 +31704,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||icbjetaiczjsh.site^
 ||iccihomoulkrg.online^
 ||iccku.com^
+||icdijamloelpb.site^
 ||icdirect.com^
 ||icecaptifter.com^
 ||icelessbogles.com^
@@ -31899,6 +31982,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||igyswjdwkppmo.online^
 ||igzhfupdpsk.com^
 ||ih1.fileforums.com^
+||ihacrtyjdkdfs.space^
 ||ihafoekmnevmx.com^
 ||ihbkqdj55.com^
 ||ihcjfeclbdzde.site^
@@ -31911,6 +31995,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ihitsatrewkqo.website^
 ||ihixaaflnjkkp.site^
 ||ihixmyzlqb.com^
+||ihmbludniucay.website^
 ||ihmonitor.luckincoffee.us^
 ||ihocayhncdijs.site^
 ||ihpkdfnisctqr.space^
@@ -31996,6 +32081,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ijryyfexcfknw.online^
 ||ijucmzrifdaba.online^
 ||ijuhznhaxauyi.site^
+||ijuidrfilrplp.space^
 ||ijumekarzvzpp.online^
 ||ijutpkixrburi.space^
 ||ijvpzsijsvwih.online^
@@ -32481,6 +32567,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ingratitudealienatedues.com^
 ||ingresocancelacion.wixsite.com^$all
 ||ingress.linktr.ee^
+||ingrossiodine.cfd^
 ||ingszlmcsuwyu.site^
 ||ingzkzngpedzz.website^
 ||inhabitedgangoppose.com^
@@ -32862,6 +32949,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ipgeolocation.abstractapi.com^
 ||iphdncqthqwll.website^
 ||ipifsepvcxtri.site^
+||ipihykkqqpupv.space^
 ||ipimsnjzdlevp.online^
 ||iplabkliosubm.space^
 ||iplabmilvfbeu.space^
@@ -32901,6 +32989,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||iqbrephakndpv.online^
 ||iqcyrzfp.com^
 ||iqdlhrulwhnzt.space^
+||iqecnphccaguy.site^
 ||iqgiemevftbio.space^
 ||iqgyjcdyojkjp.online^
 ||iqhpmdeiqlyor.website^
@@ -32927,6 +33016,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||iqxwrpgefakdi.online^
 ||iqyhvzvpshtva.online^
 ||iqzjdpmkzglge.online^
+||iqzqagolxwjwj.website^
 ||ir-sdk.guardease.com^
 ||ir0d0r1.jp^$doc
 ||ir3f1x3aet.com^
@@ -33276,6 +33366,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ixelgwaalonhe.website^
 ||ixfbyzmamkeol.space^
 ||ixffxruloykhf.site^
+||ixfxnwfbdwckc.website^
 ||ixfzykfnvpwro.online^
 ||ixhqrfzzijjjz.site^
 ||ixhthuqqwqmmi.site^
@@ -33311,6 +33402,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||iyfnzgb.com^
 ||iygxhuyhufzby.site^
 ||iyhaatedew.com^
+||iyiepnkxrsoho.online^
 ||iyiitjnhntnvcl.com^
 ||iyiqffemorfuc.site^
 ||iylmhxsetacid.space^
@@ -33376,6 +33468,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||izuppdvthgmfo.space^
 ||izvclwnnwbytd.site^
 ||izvryzfwgldrg.site^
+||izwalmdybuykj.website^
 ||izwhgqdebwqmq.site^
 ||izwlnxsuiczqs.online^
 ||izwsyvwgbordh.space^
@@ -33573,6 +33666,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||jbchzbhwbtvvt.site^
 ||jbcihoawsbpmq.site^
 ||jbcotssmdjetb.site^
+||jbdknfrwhynnl.website^
 ||jbdtnnoeozuek.website^
 ||jbfwec4rwf8i9qj3nj19e1y1rj1f5.cyou^
 ||jbheaolymgnkr.website^
@@ -33597,6 +33691,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||jbtul.com^
 ||jbtzenvvhqaaf.website^
 ||jbuegeejecfca.website^
+||jbunaoloyhrex.space^
 ||jbvonjwdczupq.site^
 ||jbvtdmftbemaf.space^
 ||jbw4kkuf2y.com^
@@ -33763,6 +33858,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||jewellerybroadlyisabella.com^
 ||jewelsobstructionerosion.com^
 ||jewhxirmzjpug.online^
+||jewpqizbyvzzj.online^
 ||jexbndsybbpni.space^
 ||jexphjnpjnyvv.online^
 ||jeycmzwemqzfr.com^
@@ -33880,6 +33976,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||jhhv22erzs.com^
 ||jhigujqqfkzhx.online^
 ||jhjgzxkdlztab.site^
+||jhjsufrmhpqyh.space^
 ||jhkfd.com^
 ||jhkgzbupzluiz.online^
 ||jhkrexvvfd.com^
@@ -34494,6 +34591,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||jshqqisdaghkz.space^
 ||jshvwhcznwigo.site^
 ||jsipdfurro.com^
+||jskmxrzfeafix.space^
 ||jslog.zapps.vn^
 ||jsmcrptjmp.com^
 ||jsmcrpu.com^
@@ -34769,8 +34867,10 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||jwuoflnhia.in^
 ||jwutznbnhgmkg.online^
 ||jwuxryzdclpzp.site^
+||jwvocjjdbwwjq.website^
 ||jwxggyivum.icu^
 ||jwxwvjsoadjlze.com^
+||jwxzsayzyipoh.online^
 ||jwywulzijd.in^
 ||jwzfoyhhesarw.online^
 ||jx3.freepornobook.com^
@@ -34979,6 +35079,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||kafizhulsite.cyou^
 ||kaggle.io^
 ||kahblkqxbjscd.website^
+||kahedvnialqdb.space^
 ||kahenyptedkzt.website^
 ||kahrucmzafqan.online^
 ||kahzlsujylqiqe.com^
@@ -35094,6 +35195,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||kbjuqbdplwpjm.online^
 ||kbjwopl872ut84241zlxpkejt.cyou^
 ||kbkb.bet^$doc
+||kbkjfoqgvgbxp.space^
 ||kbkkvtmfvkozb.online^
 ||kbkucftgxkqyy.online^
 ||kblcxsoxssgds.online^
@@ -35204,6 +35306,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||kebarleora.cfd^
 ||kecit2rc5pnzwcumye.cyou^
 ||keckedgrucche.cfd^
+||kecnsgpqgsxwb.space^
 ||kecrdgqevcqna.website^
 ||ked61ojxow.com^
 ||kedcnefhjkzra.online^
@@ -35242,6 +35345,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||kekiwzzzczeio.site^
 ||kekmwvqrrexim.online^
 ||kektds.com^
+||kekvlcdxjtjan.website^
 ||kelewverfsrbr.online^
 ||kelfnfabbwugq.online^
 ||kellyshelioid.rest^
@@ -35303,8 +35407,10 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||kez2h8pzt815g2.cyou^
 ||kf4kwomxhl.com^
 ||kfa9grestp.com^
+||kfbdqryzvkgjf.website^
 ||kfbmswmmo.com^
 ||kfbysoxcbleqk.space^
+||kfccxhehegsom.space^
 ||kfcevsqyahjej.space^
 ||kfcupwsdhu.com^
 ||kfdjjedtasohc.website^
@@ -35544,6 +35650,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||kizan.cloud^
 ||kizczfmkazfki.site^
 ||kizfmwvvmgrc.com^
+||kizqiahiprily.website^
 ||kj4gddo30.com^
 ||kj5rep8xw1wtyp.cfd^
 ||kj9t154bkvrhgn.cyou^
@@ -35575,6 +35682,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||kjoplybvqyrsw.space^
 ||kjoretngfboki.space^
 ||kjpwujecngtzm.online^
+||kjqiwrrptubsa.site^
 ||kjruofmkszebi.site^
 ||kjtekdqegxlsc.site^
 ||kjtipyiisrgig.site^
@@ -35760,6 +35868,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||knivedviqueen.com^
 ||knjasgnwitdwf.space^
 ||knk17hyeer4qrup2gk98hikx.cfd^
+||knkmrytbzcboo.site^
 ||knknoqpaxluaa.online^
 ||knlfcbbcoxvgs.website^
 ||knmvkzbtelsim.online^
@@ -35951,6 +36060,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||kqbgqbylklejl.online^
 ||kqbxjkzsyuygg.site^
 ||kqdzzzaqvbgot.site^
+||kqepbiifedpok.space^
 ||kqezisqnvieqr.site^
 ||kqftc.com^
 ||kqg8jh8rk.com^
@@ -35994,6 +36104,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||krdtvkoyuhwjs.site^
 ||krfaihltnqyrr.website^
 ||krg4f5bo.xyz^
+||krgudmrvsucvd.site^
 ||krgzxtaqwkijz.site^
 ||krhi1dc7m.com^
 ||krill.far.dev^
@@ -36093,6 +36204,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ktntdbxqjmbqp.com^
 ||ktnvonvmnzsl.com^
 ||ktocmwvtlivyq.site^
+||ktodhynaq.in^
 ||ktpzzvnffdttj.site^
 ||ktqbrsclutjkj.website^
 ||ktqihtrrmslbx.site^
@@ -36357,6 +36469,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||kzwopyeziioee.space^
 ||kzxk7xixz.com^
 ||kzxwkvkvdyzus.online^
+||kzzqswpvkgarg.site^
 ||kzzubknnwbtix7g22mkewimpn6gc.cfd^
 ||kzzxfwvwxbfuu.website^
 ||l-chat.jp^$doc
@@ -36771,6 +36884,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ldwfhkykiilho.online^
 ||ldxxawzpy9.com^
 ||ldy5.com^
+||ldybfatwloplt.online^
 ||ldyqwzfmd.com^
 ||ldzeykgjjbvmqh.com^
 ||leaacnhutcosv.store^
@@ -37387,6 +37501,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||lixelrcsuiiis.site^
 ||lixiangmo.com^
 ||lixir.wargers.org^
+||lixstcxabjzez.online^
 ||liylbxiozjhkg.online^
 ||liyzeqeyezorg.online^
 ||lizardslaugh.com^
@@ -37527,8 +37642,10 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||llwcgkvrpmrgs.online^
 ||llwgmjndizraf.website^
 ||llwiazpvumalz.online^
+||llwijqardtsim.online^
 ||llxemmopmuitk.space^
 ||llxjrt.icu^
+||llxohhxtlxryg.website^
 ||llxuggnaaghgg.space^
 ||llyjwpmbhzuwe.website^
 ||lm-publicities.nyc3.digitaloceanspaces.com^
@@ -38035,7 +38152,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||login.go-rilla.mobi^
 ||login.goclickz.com^
 ||login.goodgamer.gg^
-||login.high-on-ads.com^
 ||login.infinety.hu^
 ||login.infinityexplorers.com^
 ||login.junnifyteam.com^
@@ -38412,6 +38528,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||lsdqpgmlyalfh.website^
 ||lsfcutijcptpd.site^
 ||lsfkadmo.com^
+||lsfoajfbyfyqa.site^
 ||lsfskqpjzosis.space^
 ||lsgahgkflbqwk.website^
 ||lsijoihaqpcfb.site^
@@ -38691,6 +38808,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||lxndpxudyrqyy.online^
 ||lxne5foxy7pyxim.cyou^
 ||lxovrggqvtgxs.com^
+||lxpljxyijikgd.space^
 ||lxrc3jul4.com^
 ||lxrhymhpiycum.online^
 ||lxsfjcgoemuqq.space^
@@ -38780,6 +38898,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||lzwdh6iwo.com^
 ||lzxdx24yib.com^
 ||lzybyzttqdrzq.online^
+||lzyusxkonmkdp.website^
 ||m-ateria.com^$doc
 ||m-chromadrone.prod.suno.com^
 ||m-eteor.com^$doc
@@ -38790,6 +38909,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||m-lotosystems.com^$doc
 ||m-rtb.com^
 ||m-stratovibe.prod.suno.com^
+||m-tag.tver.jp^
 ||m.1gr.cz^
 ||m.archera.ai^
 ||m.atm.youku.com^
@@ -41653,6 +41773,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||mcnuzaallztck.website^
 ||mcnxsrpgxzwem.online^
 ||mcobtobfooqc.in^
+||mcoletmcadloh.online^
 ||mcppsh.com^
 ||mcpuwpsh.com^
 ||mcrbrfbdoskxd.website^
@@ -41667,6 +41788,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||mct-niger.com^$all
 ||mctxyvltgfvuv.space^
 ||mcufzgnigghqb.site^
+||mcunhdjfpolpa.website^
 ||mcupugojztic.in^
 ||mcycanelefcxb.online^
 ||mcymghkpdhqmk.website^
@@ -41684,6 +41806,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||mdgncqucctria.website^
 ||mdhv.io^
 ||mdjaqbmzrwrcx.space^
+||mdjjnuoynxfwr.site^
 ||mdlidofju.com^
 ||mdlvjwcrxxmbh.online^
 ||mdlzerorudzrdy.com^
@@ -42266,6 +42389,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||mias92zmaf.com^
 ||miav-cse.avlyun.com^
 ||miayarus.com^
+||mibfseojuajew.online^
 ||micfagmbbtwda.website^
 ||michiakagi.com^$doc
 ||michiakari.com^$doc
@@ -42315,6 +42439,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||mierslkkekrml.website^
 ||mifamlfziobx.in^
 ||migaelqamaefp.online^
+||migalebugeyes.cyou^
 ||mightembarrassedlaw.com^$doc
 ||mignished-sility.com^
 ||migrationannarequested.com^
@@ -42609,6 +42734,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||mlcvibxhsegss.online^
 ||mlcvxdkhonjjo.site^
 ||mlcwydddevumu.space^
+||mlegsiyifylkb.website^
 ||mlepzhgpdtyfb.site^
 ||mleqb8227.com^
 ||mlfyllnkqsizp.website^
@@ -43245,6 +43371,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||mr2cnjuh34jb.com^
 ||mr6c4eqmh.com^
 ||mrarcydmwhehi.site^
+||mraskyhmyojf.in^
 ||mraza2dosa.com^
 ||mrbasic.com^
 ||mrbonus.com^
@@ -43535,6 +43662,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||muxc8wxhv.com^
 ||muxzipacympze.website^
 ||muzarabeponym.website^
+||muzhikswhoop.rest^
 ||mv.outbrain.com^
 ||mv.treehousei.com^
 ||mv3yrsh593.com^
@@ -43636,6 +43764,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||mxizjfeqmnmzc.site^
 ||mxjvsovvqnwew.online^
 ||mxjxinpidvsih.site^
+||mxksbflpkztqf.site^
 ||mxlozseyvrocs.website^
 ||mxlqgplenjdrc.site^
 ||mxlun.com^
@@ -43647,6 +43776,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||mxplkedtbwlqx.site^
 ||mxptint.net^
 ||mxpucjutlugfn.site^
+||mxpvsdtuwzqwd.online^
 ||mxqdpxzybpx.com^
 ||mxqrwohczgqlt.space^
 ||mxqvygpfsmtfk.space^
@@ -43813,6 +43943,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||mysecurify.com^
 ||myshielstore.xyz^$all
 ||mysmbkoapuust.website^
+||mysostmatzos.cyou^
 ||mystat-in.net^
 ||mystat.pl^
 ||mystats.flixfiend.top^
@@ -43827,6 +43958,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||mythdev.b-cdn.net^
 ||mythings.com^
 ||mythtracker.com^
+||mytnshqoebesv.site^
 ||mytop-in.net^
 ||mytop.live.vkvideo.ru^
 ||mytrafficads.com^
@@ -43873,6 +44005,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||mzprtajs.com^
 ||mzrawmzkdtbvd.online^
 ||mzsodbvjicria.site^
+||mzt92iv8dt.com^
 ||mztecqbedrxpi.site^
 ||mztkbkcrvlrwv.site^
 ||mztqcqhdbujiw.space^
@@ -44007,6 +44140,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||nametraff.com^$third-party
 ||namimedia.com^
 ||namkxsccdln.com^
+||namnhyokcoc.de^
 ||namol.xyz^
 ||namoxkofxrnyd.website^
 ||nan0cns.com^
@@ -44122,6 +44256,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||nbbquoefgjyoe.website^
 ||nbcollect.kugou.com^
 ||nbcollectretry.kugou.com^
+||nbdfccdjttwje.website^
 ||nbdgqzqexcpvn.online^
 ||nbdysfxadsfji.website^
 ||nbevskgrmcsek.site^
@@ -44146,6 +44281,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||nbovvhut6yituwec.cyou^
 ||nbphvyiir.com^
 ||nbqeoezniykhm.space^
+||nbqnxsolommhm.site^
 ||nbqtxkctqz9lqxyzby.cyou^
 ||nbsdk-baichuan.taobao.com^
 ||nbsfmradio.com^$all
@@ -44172,6 +44308,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ncdojcxdyoiuu.website^
 ||ncdplvdquspma.online^
 ||ncdwxedifhfki.site^
+||ncfbpzotvcozk.website^
 ||ncggqfjh.com^
 ||ncieuiouesnbm.website^
 ||nckwqvpngvlce.space^
@@ -44179,6 +44316,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ncmwkzpijn.com^
 ||ncnqvqyekbvno.site^
 ||ncnwmwomz.com^
+||ncoejgexrebkk.online^
 ||ncpgfmbhzxqba.online^
 ||ncpvujvccobra.online^
 ||ncqbhbltopuqq.site^
@@ -44504,6 +44642,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||nfhvxhefuevwh.website^
 ||nfhyeymoglzqx.online^
 ||nfhzgaorutyel.online^
+||nficmdyvetead.website^
 ||nfitekfooeigt.website^
 ||nfitvkybxaibh.space^
 ||nfjqohxplznsk.site^
@@ -44856,6 +44995,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||nltlotgpuggsj.site^
 ||nltwyiypyjnkg.space^
 ||nlucsdmhnfvkw.online^
+||nluuhkqesbrfz.website^
 ||nluyukqnyfjfk.space^
 ||nlvia9e7me.com^
 ||nlvxwyesryreu.space^
@@ -44913,6 +45053,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||nn1cw.2kf8i5nfucl5fyw6rgw7o6.cyou^
 ||nnacfikowpsjw.online^
 ||nnakbqdeqeqyv.site^
+||nnapdvgvjbdmz.website^
 ||nnblgilknrkjh.website^
 ||nnblhywxxvofw.space^
 ||nndauituswshm.space^
@@ -44992,6 +45133,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||nofvbfkeaisfc.online^
 ||nogruptexn.com^$doc
 ||nogsdjlayhgfl.online^
+||nohdfuhouqyyd.space^
 ||nohowsankhya.com^
 ||noi9va4ewa.com^$doc
 ||noirepatin.com^
@@ -45179,6 +45321,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||npkwklwnjnvzpj.com^
 ||nplsxlziftfbnk.com^
 ||nplutstbfgyso.online^
+||npmcache.com^
 ||npmfetklmwfzj.online^
 ||npmpkifgbiqar.online^
 ||npmtyfajkldkj.space^
@@ -45323,7 +45466,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||nstat.headlines.pw^
 ||nsthczdba1.com^
 ||nstltp.icu^
-||nsul.cn^
 ||nsureapi.com^
 ||nsvzqoxdgwjlv.space^
 ||nswaoedisccqm.online^
@@ -45677,6 +45819,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||nzuekqn.com^
 ||nzurlmq.com^
 ||nzvmpjjkpinlbi.com^
+||nzvtbuppawibe.website^
 ||nzwecadkryhup.site^
 ||nzxepbrvqtmwn.online^
 ||o-cean-fortune.biz^$doc
@@ -46076,6 +46219,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||oevonguevfhps.online^
 ||oewa.at^
 ||oewabox.at^
+||oextplipifchm.online^
 ||oeyqfwftrbzvh.space^
 ||of-results.com^
 ||of224usrpq.com^
@@ -46216,6 +46360,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ogvaktqu.in^
 ||ogvnfdtunhiwf.space^
 ||ogvxkccnmltkz.online^
+||ogwczjcuwpihk.space^
 ||ogwsktwhfwlky.space^
 ||ogxrnlidijwxg.website^
 ||ogyegeugvwybx.online^
@@ -46288,6 +46433,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||oi.transhero.com^
 ||oi0wm8b09.com^
 ||oiawfriejnfbv.site^
+||oibpawormg.com^
 ||oidgctozcfsrr.site^
 ||oidiaacrodus.click^
 ||oidnrkswylswk.site^
@@ -46463,6 +46609,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||olivedinflats.space^
 ||oljzzc14.xyz^
 ||olkmpeqata.in^
+||olknqoqgamfyp.space^
 ||ollksunixlltx.space^
 ||ollsok.icu^
 ||olmeramarketing.com^
@@ -46581,6 +46728,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||onapp.haravan.com^
 ||onatallcolumn.com^
 ||onaudience.com^
+||onaxhrtsbjrzj.space^
 ||onbdwuzu.in^
 ||onbtqgokrasec.site^
 ||onbzmxyhzfnff.space^
@@ -46709,10 +46857,12 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||onwardclick.com^
 ||onwardflee.com^
 ||onwardperishvaluables.com^
+||onwbtdnmjlvgj.online^
 ||onwmmuxgvnpyw.online^
 ||onxfqnzyfbmio.online^
 ||onxgaladrj.in^
 ||onxxvsjukorrb.online^
+||onymkasohqcvt.site^
 ||onzj79fce.com^
 ||oo-t.com^
 ||ooadrhsqiofhv.space^
@@ -46790,6 +46940,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||opealleven.com^
 ||open-analytics.hrw.org^
 ||open-office.fr^$doc
+||open-withlsdebat.org^
 ||open.e.kuaishou.com^
 ||open.isnssdk.com^
 ||open.kuaishouzt.com^
@@ -46812,6 +46963,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||openlive.chat^$all
 ||openlog.tapapis.cn^
 ||openlog.tapapis.com^
+||openmeck.click^
 ||openmindedaching.com^
 ||openmindedpassengerserr.com^
 ||openmindter.com^
@@ -47001,6 +47153,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||orckdewf.com^
 ||orcsaraldom.in^
 ||orcvupxik.com^
+||orcxtevasojq.de^
 ||orders-processed.com^$all
 ||ordfkfcnrrlzr.online^
 ||ordinary-check.com^
@@ -47033,6 +47186,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||origoclick.com^
 ||origunix.com^
 ||orion.bendingspoons.com^
+||orisrdymbyfso.space^
 ||oritooep.win^
 ||orivuo7q.1mmmz8jcll9fkznmlkvtxbo9grlc.cyou^
 ||orjfun.com^
@@ -47410,6 +47564,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||owneriq.net^
 ||owouqmotnfwan.space^
 ||owovfdbpuymfa.online^
+||owpey1jjvm.com^
 ||owqbirykia.com^
 ||owqdkqshefhbi.website^
 ||owqeqrsdkdyhj.online^
@@ -48164,6 +48319,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||pboadsgyalldd.site^
 ||pbogarwurwgxp.com^
 ||pbokotlibvpet.website^
+||pbopfayp3.com^
 ||pbpocruazjvsu.online^
 ||pbqtdprvlotta.online^
 ||pbqxrrwoltzaj.website^
@@ -48172,6 +48328,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||pbterra.com^
 ||pbuhjpcclnvjr.online^
 ||pbwanaqyvqptj.site^
+||pbwmttaylyccc.online^
 ||pbxai.com^
 ||pbyfqdlhzrrit.online^
 ||pbymqomcjgyqk.online^
@@ -48188,6 +48345,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||pcapp.store^$doc
 ||pcaqedtlygwlt.website^
 ||pcbixpbwdxqoa.site^
+||pcbnftzearctf.website^
 ||pcbqgxhvsvjuk.online^
 ||pccare-360.cn^$all
 ||pcccxvckbqdlb.site^
@@ -48544,6 +48702,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||pffbvnlvgcxwi.com^
 ||pffmpgvrc.com^
 ||pffpntfwtewji.website^
+||pfgutxljprkxq.website^
 ||pfh01c50p.com^
 ||pfhnrxinmndvx.site^
 ||pfiuyt.com^
@@ -48601,6 +48760,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||pgo99.com^
 ||pgovikzhcfwwu.space^
 ||pgoycmzrmtklo.space^
+||pgpacqrwlvosp.online^
 ||pgpartner.com^
 ||pgpuonqjgfcdg.online^
 ||pgshkzyqxqjjb.online^
@@ -48716,6 +48876,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||photocopypredatorbears.com^
 ||photographyoath.com^
 ||photonssike.cyou^
+||photos.pixlee.co^
 ||photospace.life^
 ||photovault.pics^
 ||photovault.store^
@@ -49929,6 +50090,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||pqudnqrlwleqr.site^
 ||pqurxlh7xk.com^
 ||pqvkgjvxmpgtj.site^
+||pqyqkidckyxen.website^
 ||pqzwpychl.com^
 ||pr-0m.link^$doc
 ||pr-bh.ybp.yahoo.com^
@@ -50729,6 +50891,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||pumaqmqix.com^
 ||pumhpxdttyblz.site^
 ||pumicerernst.qpon^
+||pumjtpaqmxzpz.space^
 ||pumpbead.com^
 ||pumpkin.abine.com^
 ||pumslbbuatqig.online^
@@ -50856,6 +51019,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||pushtoast-a.akamaihd.net^
 ||pushtorm.net^
 ||pushtrust.com^
+||pushtupanama.click^
 ||pushub.net^
 ||pushyconsequence.com^
 ||pushyimmaculateinestimable.com^
@@ -50888,6 +51052,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||pvayoxrmldunr.website^
 ||pvcqfwptomufy.online^
 ||pvdbkr.com^
+||pvdchrclpdxhd.online^
 ||pvdnugjwyrkad.website^
 ||pvdovioxxfhkm.site^
 ||pvdsnjynikbno.website^
@@ -51256,7 +51421,9 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||qcmtxdjqftulh.site^
 ||qcnljeukwbfdu.online^
 ||qcobvdvhldboz.online^
+||qcoyfiebopaor.site^
 ||qcpdhcjt.com^
+||qcplcswcfawqm.online^
 ||qcqntwlipjjjy.site^
 ||qcs6kxekav.com^
 ||qcsjqchatmwpj.space^
@@ -51365,6 +51532,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||qfluxzmdfyyny.online^
 ||qfolfaguuzvmm.site^
 ||qfpdiqbjienhw.site^
+||qfpyahmulixdw.website^
 ||qfqgzbbjjutfs.site^
 ||qfqwgarymap.com^
 ||qfsehfsamzqxf.online^
@@ -51653,6 +51821,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||qnpy8bumnc.com^
 ||qnquajjjjdekm.site^
 ||qnscvrwvccjme.online^
+||qnsp9xns4.com^
 ||qnsr.com^
 ||qnuqorqohlcxy.online^
 ||qnw0cru1i5.com^
@@ -51668,6 +51837,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||qobfocmmyhbaw.space^
 ||qobpndboehbrn.online^
 ||qoclick.com^
+||qocmpfmniopzq.online^
 ||qodqynakgsfho.space^
 ||qodvvsjijuxel.space^
 ||qoebdgzpnonpu.online^
@@ -52085,6 +52255,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||qvwcrygyfqeih.site^
 ||qvwvsajsiwmhb.site^
 ||qvwyvgqiiiblm.space^
+||qvxoxqvcprury.website^
 ||qvzynkitqiook.site^
 ||qw7fi6e194.com^
 ||qwapi.com^
@@ -52140,6 +52311,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||qxehvnvppybos.website^
 ||qxgfqfdbsdbsw.site^
 ||qxgloyadavqvf.space^
+||qxgrdzrvxn.click^
 ||qxif497o6q61e2nep.cyou^
 ||qxilgnpx.com^
 ||qxipoaozxpedk.space^
@@ -52202,6 +52374,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||qzdkxfibnvcxx.website^
 ||qzdqta.com^
 ||qzdsycgjsiakb.site^
+||qzfcuexydjwnn.site^
 ||qzgn652dp.com^
 ||qzhjpkgifhcfh.space^
 ||qziwudvxehuaw.space^
@@ -52812,6 +52985,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||reclinecostumepessimistic.com^
 ||reclinetunepollen.com^
 ||recmd-cmp.hismarttv.com^
+||recockspiggle.rest^
 ||recodemumbo.com^
 ||recollectautomatically.com^
 ||recommend-drcn.hms.dbankcloud.cn^
@@ -52897,6 +53071,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||redwingmagazine.com^
 ||redwolfmoon.com^
 ||redwudsabana.com^
+||redxeeyzumanp.online^
 ||reeareuvukmvo.online^
 ||reebr.com^
 ||reedsbullyingpastel.com^
@@ -53160,6 +53335,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||report.dxunion.cn^
 ||report.iciba.com^
 ||report.pixverse.ai^
+||report.shunchangzhixing.com^
 ||report.starshort.online^
 ||report.tantanapp.com^
 ||report.tencentmusic.com^
@@ -53659,6 +53835,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||rjfxxciv.com^
 ||rjgfvejdujegg.site^
 ||rjiabaqzpzndn.website^
+||rjkfbhtughbox.site^
 ||rjlfacjephuqy.website^
 ||rjlknereytnuz.website^
 ||rjqwkmcvxsouz.space^
@@ -53824,6 +54001,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||rnmvycnfkeinl.website^
 ||rnobgcmopfsfw.online^
 ||rnoliuuhsrqjc.site^
+||rnonidyqfkivo.online^
 ||rnopankivhjyn.site^
 ||rnotraff.com^
 ||rnpufzsiovbo.com^
@@ -54167,6 +54345,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||rsrldrnubehntu.com^
 ||rsrqlxsqunwjo.online^
 ||rss.dtiserv.com^
+||rssgfebzngwyz.site^
 ||rssgjacxhihhr.space^
 ||rssvpojmnzvge.online^
 ||rst.pornyhd.com^
@@ -54431,6 +54610,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||rtbflairads.com^
 ||rtbmedweb.com^
 ||rtbplatform.net^
+||rtbqaojfrqfbd.website^
 ||rtbrenab.com^
 ||rtbscale.com^
 ||rtbserve.io^
@@ -54477,6 +54657,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||rtmark.net^
 ||rtmkoajpevprj.space^
 ||rtmtuclivckwu.site^
+||rtmwaiihmnwfz.space^
 ||rtmyrhdfbzsmk.com^
 ||rtnews.pro^
 ||rtnl.bxcl.de^
@@ -54646,6 +54827,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||rupgzdtrqscrx.site^
 ||rural-report.pro^
 ||rurbancuppen.com^
+||rurndaletcfds.site^
 ||rusenov.com^
 ||rusoezjtmlqix.site^
 ||rusppiah.in^
@@ -54669,6 +54851,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ruthsize.com^
 ||rutseasickmunch.com^
 ||ruttilymafic.click^
+||rutvdgkriqitw.site^
 ||ruucfywqzswee.website^
 ||ruuzqjaoattkl.site^
 ||ruvtuzju.in^
@@ -54717,6 +54900,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||rvv.emol.com^
 ||rvwcdvpihzfqx.online^
 ||rvxdfinwfunyj.site^
+||rvxnwfzwyibhk.website^
 ||rvzzlpmsg.com^
 ||rw.marchex.io^
 ||rw360x.com^
@@ -54802,6 +54986,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||rxys.cn^
 ||rxzcheqbhtxdw.com^
 ||rxzfhfmoegfvts.com^
+||rxzscxxovngpu.website^
 ||ry6wy3dr62usd0fnicfk.com^
 ||ry7icaih0p.com^
 ||ryabokoshka.link^
@@ -54847,6 +55032,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||rz6jf5oqz.com^
 ||rza.pmu.fr^
 ||rzavocaonqdjj.space^
+||rzayyzjnrynph.space^
 ||rzbbqovsrrugf.space^
 ||rzbvxn.icu^
 ||rzdvkklscofjy.site^
@@ -55210,6 +55396,8 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||saipsoan.net^
 ||saithdiamb.cyou^
 ||saixcbzjrieif.site^
+||sajdufkxhhfeg.website^
+||sajrxymu.click^
 ||sakiganched.click^
 ||sakncwtbggxik.site^
 ||saknmqlonwuok.site^
@@ -55446,6 +55634,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||sbx.pagesjaunes.fr^
 ||sbxoukhwafjlx.site^
 ||sbydvwdgsfoqj.site^
+||sbyssbkdfixns.space^
 ||sbzbknelfeqkz.site^
 ||sbzj-defender.pro^
 ||sc-analytics.appspot.com^
@@ -55488,6 +55677,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||scfsdvc.com^
 ||scgfkxgnyjvbu.site^
 ||scgnuwmfw.com^
+||scgswlworurqu.space^
 ||schema-whatsapp.com^$doc
 ||schemecontinuingwinning.com^
 ||schjmp.com^
@@ -55538,6 +55728,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||scotlacomp.cc^$all
 ||scoundrelbreakdown.com^
 ||scounter.rambler.ru^
+||scour.com^
 ||scout.data.funkedigital.de^
 ||scowljkqwjtvj.online^
 ||scowlsdensus.cyou^
@@ -55621,6 +55812,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||sdfpeexfuflgb.site^
 ||sdfsdvc.com^
 ||sdg.desihamster.pro^
+||sdgasfkamemwr.space^
 ||sdgbwlnhxpyyy.online^
 ||sdgugmgkcwtaij.com^
 ||sdhfbvd.com^
@@ -55629,6 +55821,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||sdiapi.com^
 ||sdjmtziuarexc.online^
 ||sdk-ab-config.qquanquan.com^
+||sdk-adx.shanghailingye.cn^
 ||sdk-cache.video.ptqy.gitv.tv^
 ||sdk-log-inter.youdao.com^
 ||sdk-services.appsflyer.com^
@@ -57832,6 +58025,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||sqjmykhwzoyod.site^
 ||sqkbgwxsytvzs.online^
 ||sqkgrjwmrzyau.site^
+||sqkopluxvxyva.online^
 ||sqlawhdaksulk.site^
 ||sqlcbvoesbeut.online^
 ||sqlhbcmfvtsrz.space^
@@ -57958,6 +58152,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ssc9v54oew.com^
 ||sscefsol.com^
 ||sscfksiwpjxxu.website^
+||ssckesxbewswr.online^
 ||sscwuvwpchnhs.site^
 ||ssdcloudindia.net^
 ||sseadlhhrusrj.website^
@@ -58036,6 +58231,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||sst.ic.com^
 ||sst.investment-bauer.de^
 ||sst.kenzapanis.nl^
+||sst.merchology.com^
 ||sst.metanet.ch^
 ||sst.missethoreca.nl^
 ||sst.mkb-brandstof.nl^
@@ -59906,6 +60102,8 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||stinkypaneltotally.com^
 ||stionicgeodist.com^
 ||stipesmidship.click^
+||stiqsvkwbkptq.website^
+||stirpslack.cfd^
 ||stisoehfehdlnv.com^
 ||stivco-analytics.vercel.app^
 ||stjkcxsematcz.online^
@@ -59914,6 +60112,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||stmmctlybutcx.site^
 ||stmtag.ru^
 ||stnvcwfmhyoqg.online^
+||stnwbwcwmclnsp.com^
 ||stoajotdjrzyr.site^
 ||stoampaliy.net^
 ||stockbook-ads.firebaseapp.com^
@@ -60067,6 +60266,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||stsgagukxftcua.com^
 ||stt.nimbusweb.me^
 ||stteeruptowind.com^
+||sttzjexgsyqmb.website^
 ||sttzvhrjklope.website^
 ||stubbornpianist.com^
 ||stuckashespassion.com^
@@ -60749,6 +60949,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||szlcgeoxvoqzs.online^
 ||szluwimnygffe.site^
 ||szmthzpepkdee.site^
+||szoaqdhpglbfq.space^
 ||szodaxdaslad.in^
 ||szpyqrgh.xyz^
 ||szpzwvdcpedjl.site^
@@ -61446,6 +61647,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||tcdjvujzfhyoc.online^
 ||tcdwm.com^
 ||tcerhxvlurvwf.site^
+||tcfbsxnnjfwzh.website^
 ||tcfjtdaovwimt.space^
 ||tcfz84v8qh1iertxuq7owff3ym.cyou^
 ||tcgikincfivus.online^
@@ -61808,6 +62010,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||tg525.com^$doc
 ||tgagqxcwhckxw.online^
 ||tgclrbecoiqtz.site^
+||tgdbfxcidlwas.site^
 ||tgdlqeqpbh.com^
 ||tgdnyxtzrxihk.site^
 ||tgel2ebtx.ru^
@@ -61980,6 +62183,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||thj.astrakhan.ru^
 ||thj36m3dm.com^
 ||thk4.com^
+||thkkr.com^
 ||thlghcrxpokrt.online^
 ||thnpyvablhpmo.space^
 ||thoeqljwjfmnt.site^
@@ -62394,6 +62598,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||tlmeaonjgwleq.online^
 ||tlmsrqbupfivk.site^
 ||tlmtr.org^
+||tlmxyprbziaip.site^
 ||tlojzxvxmjiti.space^
 ||tlouudzjifugh.website^
 ||tlpvbxfqcwviq.website^
@@ -62472,6 +62677,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||tms.hft.everyplate.com^
 ||tms.oracle.com^
 ||tms.wape.autodesk.com^
+||tmsblssafbnxn.space^
 ||tmsc.sg.endowus.com^
 ||tmserver-2.net^
 ||tmserverside.mango.com^
@@ -63922,6 +64128,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||trafficfactory.com^
 ||trafficfuelpixel.s3-us-west-2.amazonaws.com^
 ||trafficholder.com^
+||traffichubcontrol.com^
 ||traffichunt.com^
 ||trafficjunction.com^$all
 ||trafficjunky.net^
@@ -64003,6 +64210,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||travelsplayboy.com^
 ||traveltraffic.cc^$all
 ||traverseseven.com^
+||travflakxdncm.site^
 ||travidia.com^
 ||travis.bosscasinos.com^
 ||traxex.gannettdigital.com^
@@ -64298,6 +64506,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||tspops.com^
 ||tsqeciflbqamx.online^
 ||tsrhscoypwewv.site^
+||tstatic.66mobi.com^
 ||tstncdlspmvbc.space^
 ||tstwomzhxzkhf.site^
 ||tsuccwavchpvh.website^
@@ -64607,6 +64816,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||twitterfollowers.site^$doc
 ||twitterr.com^$all
 ||twitveil.com^
+||twizzymedia.com^
 ||twk20rw5v1.com^
 ||twlbjzoilwrse.site^
 ||twlw3vuz5f.com^
@@ -64765,6 +64975,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||tztbijfdycgdd.space^
 ||tzttazld.com^
 ||tzvpn.site^
+||tzyuigwzjyppo.online^
 ||u--to-u.com^$doc
 ||u-bezpieczni.pl^
 ||u-to--u.com^$doc
@@ -65080,6 +65291,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||uffpoomcsktub.site^
 ||uffubjqcdy.com^
 ||ufgraozhpskse.site^
+||ufhdvhr.click^
 ||ufhotgzwpu.com^
 ||ufhwghrdkqdvs.online^
 ||ufidxaduyqqkq.site^
@@ -65337,6 +65549,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ulmidxwcnglah.online^
 ||ulny.cn^
 ||ulog-sdk.gifshow.com^
+||ulog-sdk.ksapisrv.com^
 ||ulog.ksapisrv.com^
 ||ulog.kwai-pro.com^
 ||ulog.kwaipros.com^
@@ -65727,6 +65940,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||union-mlog.bigda.com^
 ||union-record.oss-cn-zhangjiakou.aliyuncs.com^
 ||union.china.com.cn^
+||union.eff.qq.com^
 ||union.macoms.la^
 ||union.macoms.la^$all
 ||unionadjs.com^
@@ -66005,6 +66219,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||uqarbdiuhttwo.website^
 ||uqaymrtomzmfm.site^
 ||uqbdkzcwhdiqa.online^
+||uqcdn-ad.com^
 ||uqepeiux.com^
 ||uqezxdyfwcqgn.website^
 ||uqgfogmaelnvl.online^
@@ -66328,6 +66543,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||uufeoekcvzdwp.online^
 ||uufgarwmibysu.online^
 ||uufujrlqchjie.space^
+||uugjpsicnkgqe.space^
 ||uuhapochhbjzl.site^
 ||uuhhghulm.com^
 ||uuhilcymbprkl.website^
@@ -66463,6 +66679,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||uxoanimebvoln.website^
 ||uxofowiuxrvgp.online^
 ||uxpjzndoedoha.website^
+||uxrtgqecgrzzu.site^
 ||uxrwxlja.com^
 ||uxsyynwodf.com^
 ||uxtcosmsdhpby.site^
@@ -66597,6 +66814,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||v3.gdt.qq.com^
 ||v37cviyje9vwn37.cyou^
 ||v3ekghfm2l.com^
+||v3mi.gdt.qq.com^
 ||v402.canoncitydailyrecord.com^
 ||v476.reporterherald.com^
 ||v4hxv1tw0.com^
@@ -66649,6 +66867,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||vads.stellaplus.xyz^
 ||vads.vn^
 ||vaerbhsimutya.site^
+||vaevnvfsbuloq.website^
 ||vafbpeqennikp.website^
 ||vaffanyeymmjgd.com^
 ||vafgzumryb.in^
@@ -67088,6 +67307,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||vfuvsnwofwbtn.space^
 ||vfvj.z4zbj6qip2jmlxqeoh67kb96m.cyou^
 ||vfwektumalyop.com^
+||vfxblgovbbazy.website^
 ||vfxqjgqxwwjvd.online^
 ||vfyz2jncwu.com^
 ||vfzgdhkweqmxe.site^
@@ -67099,6 +67319,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||vgexzbbuusqxf.space^
 ||vgfarjwduljqm.com^
 ||vgfyzxruvnjfr.site^
+||vggrareubvzog.space^
 ||vghxvngafvxtf.space^
 ||vgilpmasmlcc.com^
 ||vgjzcwkkyzldp.store^
@@ -67119,6 +67340,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||vgvejxvanebvo.space^
 ||vgvewfkiuxve.com^
 ||vgvlomnrcekke.website^
+||vgxalulhqqyjp.site^
 ||vgxjxrbvldgfw.online^
 ||vgy56qwppl23h4j2zg1hqxv4.cfd^
 ||vgzogmuqcjhul.space^
@@ -67128,6 +67350,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||vhcnpglbmsuhn.online^
 ||vhdbqelbulsyv.site^
 ||vhdoxakztfwdp.website^
+||vhdrmrrpqnvve.space^
 ||vhdtukjxfzesr.online^
 ||vhdypcfgjiisu.online^
 ||vhfdkqtbbqxmn.online^
@@ -67144,6 +67367,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||vhnmfrkruzdqg.space^
 ||vhnuaatydmqeg.site^
 ||vhojdkvcadavb.space^
+||vhoqrutmerpru.website^
 ||vhpapegsyiea.com^
 ||vhrhkpvgygoegn.com^
 ||vhrjzafblesxw.com^
@@ -67278,6 +67502,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||views.romaniatv.net^
 ||viewsense.ai^
 ||viewtraff.com^
+||vigacxtnodomb.online^
 ||vigcvrvqqcapb.site^
 ||vigilancebreaking.com^
 ||vigilantsurround.com^
@@ -67458,6 +67683,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||vjdciu.com^
 ||vjehbytyxzsom.site^
 ||vjembmkqajklq.top^
+||vjeyixgjfreua.space^
 ||vjfsjdjhuckpzb.com^
 ||vjgxclult.com^
 ||vjhfsebbyxwru.website^
@@ -67737,6 +67963,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||vpbjuracackcm.online^
 ||vpbugplg.com^
 ||vpc-whatsapp.com^$doc
+||vpcbbnycbhycs.site^
 ||vpcjijijkzhjv.space^
 ||vpcnode-whatsapp.com^$doc
 ||vpfcglnwbtrqn.space^
@@ -67780,6 +68007,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||vpx4fmj4z6.com^
 ||vpxyw6rbv3.com^
 ||vpy105341.com^
+||vpybgqjmttikj.online^
 ||vpynfxjszamas.space^
 ||vqbrvsizdcxzv.space^
 ||vqdqbloehwafw.online^
@@ -68026,6 +68254,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||vvwrajbckvfng.website^
 ||vvxzbmwfztkdl.online^
 ||vvzjhzccndbhva.com^
+||vvzytfoymyunb.space^
 ||vw1.gestimnogo.net^
 ||vwalfezmil.in^
 ||vwatrqyjlxtod.website^
@@ -68043,6 +68272,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||vwkrrwxbuvotg.space^
 ||vwnjjfehgryri.space^
 ||vwnoxazmsvirn.space^
+||vwnxpeeiibcfp.online^
 ||vwohegzvjaosz.site^
 ||vwonwkaqvq-a.global.ssl.fastly.net^
 ||vwpgnvwgywbrfo.com^
@@ -68342,6 +68572,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||walisvnyghfqa.online^
 ||walkeralacrityfavorite.com^
 ||wall.vgr.com^
+||wallabooks.com^
 ||wallaby.cron.help^
 ||wallaby.legendkeeper.com^
 ||wallabyhusky.com^
@@ -68542,6 +68773,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wcdezpiqgwwjc.online^
 ||wcdmvjbbkdhzc.space^
 ||wcdtabfmavryc.space^
+||wcdyyketfqsti.online^
 ||wcedifmyfokol.online^
 ||wceqp5pcyg3mjynr662uv1o.cyou^
 ||wcfwdjrjyruvn.online^
@@ -69009,6 +69241,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wfsczypfjnova.online^
 ||wftwr86nu2.casino-uden-id.dk^
 ||wfumfysum.in^
+||wfvpdlyuqspjq.site^
 ||wfwadedzk.com^
 ||wfxlcerjmcucv.space^
 ||wfzcrpfocbbzi.space^
@@ -69640,6 +69873,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wnhdrgxqh.com^
 ||wnicpzqfqnrwu.site^
 ||wnigzxrllhtpi.online^
+||wninvhtjxzjfo.website^
 ||wnjbttxyw.com^
 ||wnjpbboykjezo.online^
 ||wnkonyraxg.com^
@@ -69647,6 +69881,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wnlnufsbeepus.site^
 ||wnmejreldlzcu.online^
 ||wnmtwgjtoozaq.space^
+||wnnqivofevaka.space^
 ||wnnxtssvjhuzgw.com^
 ||wnnzn9uvyfbrqcxjb5bmyv.cfd^
 ||wnoeyhmmzfmlt.online^
@@ -69692,6 +69927,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wolf.novel.io^
 ||wolf.samarasousa.com^
 ||wollycanoing.com^
+||wolnocrqaxgtf.website^
 ||wolsretet.net^
 ||woltarty.com^
 ||wolve.pro^
@@ -69819,6 +70055,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wphkaxlvjxilq.online^
 ||wphwblykxoiia.online^
 ||wpiadbxpy.in^
+||wpjgxw.click^
 ||wpjthqowjrovl.site^
 ||wplfigefidhrmw.com^
 ||wplgowfnbwuiz.site^
@@ -69836,6 +70073,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wps.ac.cn^$all
 ||wpshsdk.com^
 ||wpsnihocptjti.site^
+||wptaajwmxisex.space^
 ||wptbgydexjbuc.site^
 ||wptcd.com^
 ||wpu.sh^
@@ -69847,6 +70085,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wpyhziiepacds.site^
 ||wpyirxebjtvdh.site^
 ||wpymvtahjqlxv.site^
+||wpzdhvhw.click^
 ||wq26xa0tr.com^
 ||wqahdceczbxar.com^
 ||wqalnytxkurow.space^
@@ -69923,6 +70162,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wrfqmews.com^
 ||wrgcywwrodesj.site^
 ||wrggtzciozfgc.online^
+||wrhdmvxejxgne.online^
 ||wrhetachbepta.space^
 ||wrhgivbwofdba.space^
 ||wrhuawkplaniu.online^
@@ -69946,6 +70186,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wrqukqxwkmzhz.site^
 ||wrrqigpzmekcd.space^
 ||wrrsaegzdhqou.site^
+||wrsdhtrdooilq.site^
 ||wrsfgbypbzesc.site^
 ||wrsgmzehddwhg.space^
 ||wrsy5mdrj1.com^
@@ -69972,6 +70213,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wse.yts248ds.jp^$doc
 ||wsezwshs.com^
 ||wsgefymufhnxb.website^
+||wsgrprfeqevog.online^
 ||wsgybrimrnhhs.online^
 ||wshnsrzkaxktv.online^
 ||wshohxivblqwv.website^
@@ -70041,6 +70283,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wtshkjtmmrvvi.online^
 ||wtuarrlwe.de^
 ||wtufqkijiqssw.site^
+||wtujwmquvreuf.website^
 ||wtuwgbjrkj.com^
 ||wtwfocbffqqzdz.com^
 ||wtxtnklhhshhl.site^
@@ -70139,6 +70382,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wwasimhci.in^
 ||wwavo59q3.com^
 ||wwbdxxdybpfpl.site^
+||wwcsjvipdcngi.site^
 ||wwczhowikfsyz.site^
 ||wwdhgevpmxmvs.online^
 ||wweakefn.com^
@@ -70286,6 +70530,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wyojunmhapedc.site^
 ||wyprvtlugifle.site^
 ||wyptkhovqvkjw246ff9w8oyx.cyou^
+||wyqgahzwqtwzc.website^
 ||wyrkxpdolvfeh.online^
 ||wyuaxwofqyyzd.space^
 ||wyujsbwlvzhqp.website^
@@ -70324,6 +70569,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||wztfwgshlyqnr.site^
 ||wztjgjnllocvj.online^
 ||wzvqgevepjmwi.online^
+||wzvxulhenmoyb.website^
 ||wzwhvquciwzsst.com^
 ||wzwkckcqfmpmil.com^
 ||wzwndbifflvvw.website^
@@ -71065,7 +71311,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||xml-eu-v4.gtmxso-c.online^
 ||xml-eu-v4.gtmxso-v.online^
 ||xml-eu-v4.heavy-smart.online^
-||xml-eu-v4.high-on-ads.com^
 ||xml-eu-v4.hillflippush.info^
 ||xml-eu-v4.hintcore-grid.info^
 ||xml-eu-v4.hostbase.online^
@@ -71226,7 +71471,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||xml-eu.gridcode-shop.online^
 ||xml-eu.gtmxso-c.online^
 ||xml-eu.heavy-smart.online^
-||xml-eu.high-on-ads.com^
 ||xml-eu.hillflippush.info^
 ||xml-eu.hintcore-grid.info^
 ||xml-eu.hypercast-shop.online^
@@ -71394,7 +71638,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||xml-v4.gtmxso-c.online^
 ||xml-v4.gtmxso-v.online^
 ||xml-v4.heavy-smart.online^
-||xml-v4.high-on-ads.com^
 ||xml-v4.hillflippush.info^
 ||xml-v4.hintcore-grid.info^
 ||xml-v4.hypercast-shop.online^
@@ -71624,7 +71867,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||xml.hewasinlo-bid.com^
 ||xml.hewasinlovewit.com^
 ||xml.hewaterwith.com^
-||xml.high-on-ads.com^
 ||xml.hillflippush.info^
 ||xml.hintcore-grid.info^
 ||xml.hiswashiscourts.com^
@@ -71829,6 +72071,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||xnbbhxsnvxook.online^
 ||xnboo8l32flmyyzo.cfd^
 ||xncilrhkqmvrd.site^
+||xncqqwzejdyiy.site^
 ||xnemz1rc5j.com^
 ||xnfbhzbvsyepf.online^
 ||xnfjictwvrnuz.site^
@@ -71902,6 +72145,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||xpejigor.in^
 ||xpex769p5rt2e3hv8r2ur3ehrjxqqik6.cyou^
 ||xpfpctnclgruq.online^
+||xpfyqocefdcar.site^
 ||xpglvruebmgj.com^
 ||xphmbeda.com^
 ||xphudxhjbhhdc.website^
@@ -72024,6 +72268,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||xsdvzvvynldpy.website^
 ||xsfcgwydeqhuz.online^
 ||xsharenode.com^$all
+||xsiqjkxycodkb.online^
 ||xslbuoadsfsrf.space^
 ||xsmaiqewozddc.space^
 ||xsmeqhlcpsiyk.space^
@@ -72119,6 +72364,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||xu95z5e87w5vl4vtozhervozqfbe3qj2v8b7.cyou^
 ||xuaildchpomncg.com^
 ||xuajhybskerxo.space^
+||xubdufad.in^
 ||xubjwrbzpapoc.website^
 ||xuboqmbu.in^
 ||xucsbjivmbzlw.online^
@@ -72329,6 +72575,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||xyjezjqetukyk.online^
 ||xykedvwnijdoj.space^
 ||xylinagaumed.click^
+||xylnemukugeim.online^
 ||xyloylhic.rest^
 ||xynbvqwdtweib.site^
 ||xynfpgupmqkvd.space^
@@ -72349,6 +72596,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||xz0wefju.fun^
 ||xz6ogoi12.com^
 ||xz97iyiiiot3x7fo.cyou^
+||xzceennlpiskc.online^
 ||xzcjkomnnjseu.space^
 ||xzesmujr.in^
 ||xzgkarpqxpybo.site^
@@ -72579,6 +72827,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ychzstwtofebq.space^
 ||yckdlkkejbcus.website^
 ||yckzwrlrapwbk.site^
+||yclcqxjqswkld.site^
 ||ycmdbhvwupgkt.space^
 ||ycmkdxtgkbigq.space^
 ||ycnvuhcrdomqz.space^
@@ -72630,6 +72879,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ydtqgboeaqpbhr.com^
 ||yduxbkmeboovj.website^
 ||ydwekhadydlnz.space^
+||ydwrqhvksizbx.website^
 ||ydwscijgbx.com^
 ||ydyuboloevfpv.space^
 ||ydzfkzrmnqplv.site^
@@ -72649,6 +72899,8 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||yefhhuanqlbky.site^
 ||yefkrtrbqqtsf.space^
 ||yefweczqnlqoo.online^
+||yegdvjghrzzqf.website^
+||yegdwwodmcpwe.space^
 ||yegprnemph.creativelandings.xyz^
 ||yegtaizxtftpo.online^
 ||yegvjrkcasiwf.space^
@@ -72860,6 +73112,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||yjbbefafnukqy.com^
 ||yjdzqszsqttiy.store^
 ||yjeija5121.biz^$doc
+||yjfcvcugjxvjz.online^
 ||yjfhpbpnofkne.website^
 ||yjfivvaueahxg.space^
 ||yjflqogyltlsc.website^
@@ -72986,6 +73239,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ymbitawqzrqcf.online^
 ||ymbrbjxzfdljd.online^
 ||ymdqjgiecsdds.website^
+||ymdrtxspxbrbn.site^
 ||ymehnthakutyfor.com^
 ||ymesagmvlgiuo.website^
 ||ymghkfnajwmpk.space^
@@ -73101,6 +73355,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||yolopander.top^$all
 ||yomedia.vn^
 ||yomeno.xyz^
+||yomqqibhinyro.online^
 ||yomztumz.com^
 ||yonderformerly.com^
 ||yong.chazidian.com^
@@ -73159,7 +73414,6 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||yourube.com^$all
 ||yourwebbars.com^
 ||youservit.com^
-||youstarsbuilding.com^
 ||youtuba.com^$all
 ||youtube.com/@%E7%99%BD%E8%9B%87%E5%BC%81%E8%B2%A1%E5%A4%A9%E7%A5%9E%E5%B7%AB^$doc
 ||youtube.com/@%E9%87%91%E9%81%8B%E5%BC%81%E8%B2%A1%E5%A4%A9^$doc
@@ -73180,6 +73434,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||yowesemanant.click^
 ||yowiespopian.com^
 ||yowsyejcaudph.site^
+||yoxadaihkcorj.space^
 ||yoxfjudadp.com^
 ||yoxgbiywfdlsd.online^
 ||yoxggjogbagyt.online^
@@ -73411,6 +73666,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||yvbomganitwrn.site^
 ||yvbvzqvdnohgg.com^
 ||yvdfmcmebhove.website^
+||yvdpeegczsurf.online^
 ||yveelrodaemod.online^
 ||yveldihvltien.site^
 ||yvercbjclvafn.site^
@@ -73458,6 +73714,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||ywozozewmtoeh.online^
 ||ywriearzqniwc.online^
 ||ywroovnsgyftl.site^
+||ywsdstrbqixst.site^
 ||ywsxusjwuttkk.online^
 ||ywsxuzmhbfdip.site^
 ||ywtennjipgrwd.website^
@@ -73699,6 +73956,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||zamocwtuh.com^
 ||zamorokeharu.link^
 ||zangocash.com^
+||zanmqwrsyxqmc.space^
 ||zanox-affiliate.de^
 ||zanox.com^
 ||zantracker.com^
@@ -73755,6 +74013,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||zbnmyrdxthmbl.site^
 ||zborqhpkcjsao.site^
 ||zbpedfvcsdchd.space^
+||zbptrvuuxeddp.website^
 ||zbqzsgtqyzmid.website^
 ||zbrcjcdwsofu.com^
 ||zbriwdxuvdzqu.website^
@@ -73904,6 +74163,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||zettaiau.com^$doc
 ||zetunndncrbrf.online^
 ||zetusripwrecl.website^
+||zeuihqgaoonaz.online^
 ||zeus.developershed.com^
 ||zeusadx.com^
 ||zeusclicks.com^
@@ -74030,6 +74290,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||zhorihsvqdcll.space^
 ||zhoytqwswnmtp.site^
 ||zhpcleaner.com^$doc
+||zhpeullimqosq.site^
 ||zhppxjstwhjko.online^
 ||zhqpnhfgadjdo.space^
 ||zhqrceorwfmqd.site^
@@ -74203,6 +74464,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||zkyghqcgeaabl.site^
 ||zkzvtpieputzg.site^
 ||zl7k9ylk.vmkb79qlewqqwqxmql6pyy1i1lb11.cyou^
+||zlaaczpzstwek.website^
 ||zlacraft.com^
 ||zlahvpjktxngm.space^
 ||zlarsfklnxlaj.online^
@@ -74293,6 +74555,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||zmjt3xi8k.com^
 ||zmjyyrdtjgmlq.online^
 ||zmk852tp7.com^
+||zmkxrwxeykfgb.website^
 ||zml-apm-prd.dbv4.noncd.db.de^
 ||zmljotlmpycwm.online^
 ||zmlyltflfjpdn.site^
@@ -74353,6 +74616,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||zoaisgughwyvm.space^
 ||zoapumtysehna.online^
 ||zoasmnxzyhzis.space^
+||zoatjimiqcipg.website^
 ||zoaulspmuxrac.online^
 ||zoaxnpworejgn.site^
 ||zocjmqoxxeazz.online^
@@ -74498,6 +74762,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||zqqxtbygklfan.online^
 ||zqrctmpxxagnb.website^
 ||zqrltzemhxegbw4foef.cyou^
+||zqsctrdgipowc.site^
 ||zqsgcgifjibjr.website^
 ||zqtdgsgkib.icu^
 ||zqtifedwdeyqu.online^
@@ -74669,6 +74934,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||zunpnwwmyufdd.space^
 ||zunzjzxaaiwfj.space^
 ||zuoazupkztbvi.site^
+||zuoombttjjsmy.site^
 ||zuosiitbbbrxd.space^
 ||zuowen.hydcd.com^
 ||zuqqgwi.icu^
@@ -74691,6 +74957,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||zuzimbnhrfawf.site^
 ||zuznvlaqsshto.space^
 ||zuzonmzap.com^
+||zuzqparhivetf.website^
 ||zv5h2l1qdi.com^
 ||zv5q79v7c599613bb4xgou2ol983.cyou^
 ||zvcnbkarazeft.website^
